@@ -1,9 +1,9 @@
 {
   "schema": 2,
   "client": "KICKS LAB.",
-  "updated_at": "2026-11-29T02:00:00+09:00",
+  "updated_at": "2026-11-29T09:10:00+09:00",
   "data_from": "2026-11-16",
-  "data_to": "2026-11-26",
+  "data_to": "2026-11-28",
   "blocks": [
     {
       "from": "2026-11-16",
@@ -158,6 +158,34 @@
         "other": 1,
         "none": 0
       }
+    },
+    {
+      "from": "2026-11-27",
+      "to": "2026-11-27",
+      "button": {
+        "same": 48,
+        "other": 0,
+        "none": 0
+      },
+      "other": {
+        "same": 1,
+        "other": 1,
+        "none": 4
+      }
+    },
+    {
+      "from": "2026-11-28",
+      "to": "2026-11-28",
+      "button": {
+        "same": 41,
+        "other": 0,
+        "none": 0
+      },
+      "other": {
+        "same": 0,
+        "other": 1,
+        "none": 3
+      }
     }
   ],
   "tests": [
@@ -203,6 +231,26 @@
       "product": "ON CLOUDMONSTER VOID",
       "amount_jpy": 23100,
       "match": "time"
+    },
+    {
+      "date": "2026-11-27",
+      "product": "VANS LX OLD SKOOL 36 PEARLIZED",
+      "amount_jpy": 15950,
+      "match": "time",
+      "note": "incl_other_item"
+    },
+    {
+      "date": "2026-11-28",
+      "product": "SALOMON XT-6 GTX",
+      "amount_jpy": 36382,
+      "match": "utm"
+    },
+    {
+      "date": "2026-11-28",
+      "product": "SALOMON XT-6 -KICKS LAB. EXCLUSIVE-",
+      "amount_jpy": 28600,
+      "match": "time",
+      "note": "incl_other_item"
     }
   ],
   "settings": [
