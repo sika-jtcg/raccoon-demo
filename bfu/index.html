@@ -27,7 +27,7 @@
   }
   #raccoon-widget-root.rw-open #raccoon-widget-frame-wrap { pointer-events: auto; }
   #raccoon-widget-frame { width: 100%; height: 100%; border: 0; display: block; }
-  /* PC：Widget 側の CSS が 400×650 固定のため、その原寸の iframe を中央に置いて高さいっぱいまで拡大する
+  /* PC：Widget 側の CSS が 400×650 固定のため、その原寸の iframe を中央に置く（拡大しない）
      （本体で全幅対応されたらこのブロックは削除してよい） */
   .rw-scaled #raccoon-widget-frame-wrap { background: #eef1f6 !important; }
   .rw-scaled #raccoon-widget-frame {
@@ -66,7 +66,7 @@
     s.onerror = function () { status.textContent = "読み込みに失敗しました。ページを再読み込みしてください。"; };
     document.body.appendChild(s);
 
-    // 480px 以下はスマホ表示（Widget 側が全幅になる）、それ以上は原寸 iframe を拡大表示
+    // 480px 以下はスマホ表示（Widget 側が全幅になる）、それ以上は原寸（400×650）で中央表示。画面が低いときだけ縮小
     function fit() {
       var f = document.getElementById("raccoon-widget-frame");
       if (!f) return;
@@ -78,7 +78,7 @@
       }
       document.documentElement.classList.add("rw-scaled");
       var k = Math.min((window.innerHeight - barH - pad * 2) / 650, (window.innerWidth - pad * 2) / 400);
-      k = Math.max(0.6, Math.min(k, 2));
+      k = Math.max(0.6, Math.min(k, 1));
       f.style.transform = "translate(-50%, -50%) scale(" + k + ")";
     }
     window.addEventListener("resize", fit);
