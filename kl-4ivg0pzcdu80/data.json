@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "client": "KICKS LAB.",
-  "updated_at": "2026-11-30T19:35:00+09:00",
+  "updated_at": "2026-11-30T19:31:37+09:00",
   "data_from": "2026-11-16",
   "data_to": "2026-11-30",
   "blocks": [
@@ -279,6 +279,13 @@
       "amount_jpy": 28600,
       "match": "time",
       "note": "incl_other_item"
+    },
+    {
+      "date": "2026-11-29",
+      "product": "VANS LX OLD SKOOL 36 PEARLIZED",
+      "amount_jpy": 15950,
+      "match": "utm",
+      "note": "other_color_later"
     }
   ],
   "settings": [
