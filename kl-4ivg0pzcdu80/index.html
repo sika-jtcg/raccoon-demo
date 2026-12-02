@@ -77,6 +77,12 @@ tfoot td{font-weight:700;border-bottom:none}
 .tip{position:fixed;pointer-events:none;background:#111827;color:#fff;font-size:12px;padding:6px 9px;border-radius:6px;opacity:0;transition:opacity .1s;z-index:9;max-width:320px}
 footer{color:var(--muted);font-size:11.5px;margin-top:22px;line-height:1.7}
 .err{background:#FFF4E0;border:1px solid #F3D19C;padding:10px 14px;border-radius:8px;display:none;margin-bottom:14px}
+.ins h3{font-size:13px;margin:0 0 4px;color:var(--ink2);font-weight:500}
+.role{border:1px solid var(--line);border-radius:8px;padding:12px 16px}
+.role.d{border-left:4px solid var(--c-btn)}.role.a{border-left:4px solid var(--c-oth)}
+.role .num{font-size:24px;font-weight:700}.role p{margin:4px 0 0;font-size:12px;color:var(--ink2)}
+.ins ol{margin:16px 0 0;padding-left:20px}.ins li{margin:8px 0}.ins li b{display:block}.ins li span{font-size:13px;color:var(--ink2)}
+.vp td:first-child{width:34%;font-weight:500}
 </style>
 </head>
 <body>
@@ -108,6 +114,13 @@ footer{color:var(--muted);font-size:11.5px;margin-top:22px;line-height:1.7}
     <div class="card kpi"><div class="label" data-i="k3"></div><div class="num" id="k3"></div><div class="foot" id="k3f"></div></div>
     <div class="card kpi"><div class="label" data-i="k4"></div><div class="num" id="k4"></div><div class="foot" id="k4f"></div></div>
   </div>
+
+  <section class="card ins">
+    <h2 data-i="insT"></h2>
+    <p class="sub" data-i="insS"></p>
+    <div class="grid two" id="roles"></div>
+    <ol id="insights"></ol>
+  </section>
 
   <section class="card">
     <h2 data-i="dailyT"></h2>
@@ -152,6 +165,12 @@ footer{color:var(--muted);font-size:11.5px;margin-top:22px;line-height:1.7}
     </div>
   </section>
 
+  <section class="card">
+    <h2 data-i="vpT"></h2>
+    <p class="sub" data-i="vpS"></p>
+    <table class="vp"><tbody id="vp"></tbody></table>
+  </section>
+
   <footer id="foot"></footer>
 </main>
 <div class="tip" id="tip"></div>
@@ -189,6 +208,19 @@ const I18N = {
   na1:"リンクのクリック数", na1r:"Zendesk ウィジェットの商品リンクはストアへ直接遷移するため、Raccoon 側では取得できません",
   na2:"カート追加・チェックアウト離脱", na2r:"Shopify 側のイベントのため、Shopify アナリティクス（UTM ソース raccoon_ai）でご確認ください",
   foot:"数値は Raccoon AI の会話ログ（本番環境）と、KICKS LAB. 様の Shopify 注文データ（連携アプリ経由）を照合したものです。ウェルカムメッセージのみの会話・本番公開前のテスト会話は除外しています。<br>本ページには注文番号・チケット番号・会話 ID・お客様の個人情報は含まれていません。　© Raccoon AI合同会社",
+  insT:"まとめ：Raccoon AI がご購入にどう役立ったか", insS:"選択した期間の数値から自動で作成しています",
+  rDirect:"直接のご購入（AI のリンク経由）", rDirectD:"AI がご案内したリンクを経由したご購入",
+  rAssist:"後押ししたご購入（アシスト）", rAssistD:"会話後 30分以内に同じ商品ページを訪問してご購入",
+  i1:"AI との会話のあとに、{n}件・{a}のご購入を確認しました", i1d:"直接 {u}件・アシスト {o}件。リンクを押さずに戻って購入される方もいるため、リンク経由の数字だけでは AI の貢献が小さく見えます。",
+  i2:"AI は「サイズの迷い」を解く接客の場になっています", i2d:"会話 {t}件のうち {b}件（{p}）が「サイズにお困りの方はこちら」ボタンから始まっています。",
+  i3:"次の伸びしろは「別の商品のご提案」です", i3d:"別の商品・複数商品をご提案した会話は {x}件（{p}）です。",
+  i3s:"下の設定（クイック選択肢・次の質問候補・代替提案ルール）を有効にすることで、増やせる可能性があります。",
+  insNote:"※直接のご購入は日数の制限なし、アシストは会話後 30分以内のみを数えています。実際の影響はこれより大きい可能性がありますが、現時点では確認できません。<br>※ご購入は照合できた分のみです。会話とご購入の前後関係を示すもので、AI だけが購入理由とは限りません。金額は注文全体です。",
+  vpT:"PoC の評価観点と、このページでの確認状況", vpS:"現在ご覧いただいている 4 つの観点",
+  vp:[["チャットを使ったお客様のご購入につながっているか","このページで確認できます（Shopify 注文データと照合できた分）。GA4 での見方は別途ご相談中の内容です。"],
+      ["フォーム・メールのお問い合わせが減るか","このページには未反映です。週ごとの件数は LOWTEX 様側でご確認いただいています。"],
+      ["お客様がどんなことに困っているか","一部のみ確認できます（会話の入口・商品リンクの内訳）。ご相談内容の分類は反映方法を検討中です。"],
+      ["海外のお客様の利用状況と、ご相談に答えられているか","未反映です。反映方法を検討中です。"]],
   unit:"件", lc:"ja-JP"
  },
  zh: {
@@ -223,6 +255,19 @@ const I18N = {
   na1:"連結點擊數", na1r:"Zendesk Widget 的商品連結直接跳轉至商店，Raccoon 端無法取得",
   na2:"加入購物車・結帳流失", na2r:"屬於 Shopify 端事件，請在 Shopify 數據分析（UTM 來源 raccoon_ai）確認",
   foot:"數字為 Raccoon AI 對話紀錄（正式環境）與 KICKS LAB. 的 Shopify 訂單資料（經串接 App）比對之結果；已排除僅有歡迎訊息的會話及上線前的測試會話。<br>本頁不含訂單號、工單號、會話 ID 及任何客人個人資料。　© Raccoon AI合同会社",
+  insT:"結論：Raccoon AI 對購買幫上了什麼", insS:"依所選期間的數字自動產生",
+  rDirect:"直接成交（經 AI 連結）", rDirectD:"透過 AI 提供的連結完成的購買",
+  rAssist:"助攻成交", rAssistD:"對話後 30 分鐘內造訪同一商品頁並購買",
+  i1:"AI 對話之後確認到 {n} 件、{a} 的購買", i1d:"直接 {u} 件・助攻 {o} 件。有些客人不點連結、自己回到商品頁購買，只看連結成效會低估 AI 的貢獻。",
+  i2:"AI 已成為解決「尺寸猶豫」的接客場景", i2d:"{t} 件會話中有 {b} 件（{p}）從「尺寸諮詢」按鈕開始。",
+  i3:"下一個成長空間是「推薦其他商品」", i3d:"推薦其他商品・多項商品的會話有 {x} 件（{p}）。",
+  i3s:"開啟下方設定（快速選項・下一個問題建議・替代推薦規則）有機會提升。",
+  insNote:"※直接成交不限天數，助攻只計對話後 30 分鐘內。實際影響可能更多，但目前無法確認。<br>※只計算能比對到的訂單。呈現的是對話與購買的先後關係，不代表 AI 是唯一購買原因。金額為整筆訂單。",
+  vpT:"PoC 評估觀點與本頁的掌握狀況", vpS:"目前正在看的 4 個觀點",
+  vp:[["使用聊天的客人是否帶來購買","本頁可確認（僅限能與 Shopify 訂單比對到的部分）。GA4 的看法另行討論中。"],
+      ["表單・Email 詢問是否減少","本頁尚未反映。每週件數由 LOWTEX 端確認中。"],
+      ["客人在煩惱什麼","僅部分可確認（會話入口・商品連結內容）。諮詢內容分類的呈現方式研究中。"],
+      ["海外客人的使用狀況，以及是否答得出來","尚未反映。呈現方式研究中。"]],
   unit:"件", lc:"zh-TW"
  }
 };
@@ -345,10 +390,27 @@ function render(){
   $("liveText").textContent = `${T("updated")}：${up.toLocaleString(T("lc"),{timeZone:"Asia/Tokyo",month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit"})} JST${stale?T("pending"):""}`;
   $("foot").innerHTML = T("foot");
 
+  renderInsights({orders, oSum, oU, total, btn, alt, linkBase, hasConv: inside.length > 0, U});
+
   // presets
   const P = presets();
   $("presets").innerHTML = Object.keys(P).map(k => `<button class="chip ${preset===k?"on":""}" data-p="${k}">${T(k)}</button>`).join(" ");
   $("presets").querySelectorAll(".chip").forEach(c => c.onclick = () => { preset = c.dataset.p; setRange(...P[preset]); });
+}
+function renderInsights(v){
+  const sumOf = m => v.orders.filter(o => (o.match==="utm") === m).reduce((a,o)=>a+o.amount_jpy,0);
+  const n = v.orders.length, o = n - v.oU;
+  $("roles").innerHTML = [["d","rDirect",v.oU,sumOf(true)],["a","rAssist",o,sumOf(false)]].map(([c,k,cnt,amt]) =>
+    `<div class="role ${c}"><h3>${T(k)}</h3><div class="num">${cnt}${v.U}　${yen(amt)}</div><p>${T(k+"D")}</p></div>`).join("");
+  const items = [];
+  if(n) items.push([fmt(T("i1"),{n, a:yen(v.oSum)}), fmt(T("i1d"),{u:v.oU, o})]);
+  if(v.hasConv && v.btn*2 > v.total) items.push([T("i2"), fmt(T("i2d"),{t:v.total, b:v.btn, p:pct(v.btn,v.total)})]);
+  if(v.hasConv){
+    const off = D.settings.some(s => s.status==="off" || s.status==="unset");
+    items.push([T("i3"), fmt(T("i3d"),{x:v.alt, p:pct(v.alt,v.linkBase)}) + (off ? T("i3s") : "")]);
+  }
+  $("insights").innerHTML = items.map(([h,d]) => `<li><b>${h}</b><span>${d}</span></li>`).join("") + `<div class="small" style="margin-top:10px">${T("insNote")}</div>`;
+  $("vp").innerHTML = T("vp").map(([a,b]) => `<tr><td>${a}</td><td>${b}</td></tr>`).join("");
 }
 function setRange(f, t){
   if(f > t) [f, t] = [t, f];

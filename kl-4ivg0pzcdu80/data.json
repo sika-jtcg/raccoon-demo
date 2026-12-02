@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "client": "KICKS LAB.",
-  "updated_at": "2026-12-02T18:20:00+09:00",
+  "updated_at": "2026-12-03T00:10:00+09:00",
   "data_from": "2026-11-16",
   "data_to": "2026-12-02",
   "blocks": [
@@ -233,13 +233,13 @@
       "from": "2026-12-02",
       "to": "2026-12-02",
       "button": {
-        "same": 20,
-        "other": 0,
+        "same": 27,
+        "other": 2,
         "none": 0
       },
       "other": {
         "same": 0,
-        "other": 1,
+        "other": 3,
         "none": 0
       }
     }
@@ -314,6 +314,12 @@
       "amount_jpy": 15950,
       "match": "utm",
       "note": "other_color_later"
+    },
+    {
+      "date": "2026-12-02",
+      "product": "adidas SUPERSTAR II ／ adidas TOBACCO -JAPAN EXCLUSIVE-",
+      "amount_jpy": 29150,
+      "match": "utm"
     }
   ],
   "settings": [
