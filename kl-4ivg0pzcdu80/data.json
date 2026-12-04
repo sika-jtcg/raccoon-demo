@@ -1,9 +1,9 @@
 {
   "schema": 2,
   "client": "KICKS LAB.",
-  "updated_at": "2026-12-03T19:22:26+09:00",
+  "updated_at": "2026-12-04T12:00:32+09:00",
   "data_from": "2026-11-16",
-  "data_to": "2026-12-03",
+  "data_to": "2026-12-04",
   "blocks": [
     {
       "from": "2026-11-16",
@@ -247,7 +247,21 @@
       "from": "2026-12-03",
       "to": "2026-12-03",
       "button": {
-        "same": 15,
+        "same": 21,
+        "other": 0,
+        "none": 0
+      },
+      "other": {
+        "same": 0,
+        "other": 0,
+        "none": 3
+      }
+    },
+    {
+      "from": "2026-12-04",
+      "to": "2026-12-04",
+      "button": {
+        "same": 8,
         "other": 0,
         "none": 0
       },
@@ -340,6 +354,12 @@
       "product": "ASICS SPORTSTYLE GEL-NYC 2.0 GTX",
       "amount_jpy": 26400,
       "match": "time"
+    },
+    {
+      "date": "2026-12-04",
+      "product": "ASICS SPORTSTYLE HYPERSYNC × JICHOI",
+      "amount_jpy": 19800,
+      "match": "utm"
     }
   ],
   "settings": [
