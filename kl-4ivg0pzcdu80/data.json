@@ -1,9 +1,9 @@
 {
   "schema": 2,
   "client": "KICKS LAB.",
-  "updated_at": "2026-12-04T18:15:50+09:00",
+  "updated_at": "2026-12-05T09:16:48+09:00",
   "data_from": "2026-11-16",
-  "data_to": "2026-12-04",
+  "data_to": "2026-12-05",
   "blocks": [
     {
       "from": "2026-11-16",
@@ -261,14 +261,28 @@
       "from": "2026-12-04",
       "to": "2026-12-04",
       "button": {
-        "same": 14,
+        "same": 23,
+        "other": 1,
+        "none": 0
+      },
+      "other": {
+        "same": 1,
+        "other": 0,
+        "none": 3
+      }
+    },
+    {
+      "from": "2026-12-05",
+      "to": "2026-12-05",
+      "button": {
+        "same": 12,
         "other": 0,
         "none": 0
       },
       "other": {
         "same": 0,
-        "other": 0,
-        "none": 3
+        "other": 1,
+        "none": 1
       }
     }
   ],
@@ -359,6 +373,12 @@
       "date": "2026-12-04",
       "product": "ASICS SPORTSTYLE HYPERSYNC × JICHOI",
       "amount_jpy": 19800,
+      "match": "utm"
+    },
+    {
+      "date": "2026-12-04",
+      "product": "ON CLOUDMONSTER 1 WP (M)",
+      "amount_jpy": 26950,
       "match": "utm"
     }
   ],
