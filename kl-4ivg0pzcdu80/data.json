@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "client": "KICKS LAB.",
-  "updated_at": "2026-12-05T09:16:48+09:00",
+  "updated_at": "2026-12-05T09:17:44+09:00",
   "data_from": "2026-11-16",
   "data_to": "2026-12-05",
   "blocks": [
@@ -377,8 +377,21 @@
     },
     {
       "date": "2026-12-04",
-      "product": "ON CLOUDMONSTER 1 WP (M)",
+      "product": "ASICS SPORTSTYLE HYPERSYNC × JICHOI",
+      "amount_jpy": 19800,
+      "match": "time"
+    },
+    {
+      "date": "2026-12-05",
+      "product": "adidas SAMBA OG",
       "amount_jpy": 26950,
+      "match": "utm",
+      "note": "incl_other_item"
+    },
+    {
+      "date": "2026-12-05",
+      "product": "SALOMON XT-6",
+      "amount_jpy": 29817,
       "match": "utm"
     }
   ],
