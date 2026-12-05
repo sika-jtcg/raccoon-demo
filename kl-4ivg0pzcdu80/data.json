@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "client": "KICKS LAB.",
-  "updated_at": "2026-12-05T09:17:44+09:00",
+  "updated_at": "2026-12-05T18:16:15+09:00",
   "data_from": "2026-11-16",
   "data_to": "2026-12-05",
   "blocks": [
@@ -275,14 +275,14 @@
       "from": "2026-12-05",
       "to": "2026-12-05",
       "button": {
-        "same": 12,
+        "same": 20,
         "other": 0,
         "none": 0
       },
       "other": {
         "same": 0,
-        "other": 1,
-        "none": 1
+        "other": 2,
+        "none": 2
       }
     }
   ],
