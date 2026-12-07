@@ -231,10 +231,10 @@ const I18N = {
   vpT:"PoC の評価観点と、このページでの確認状況", vpS:"現在ご覧いただいている 4 つの観点",
   vp:[["チャットを使ったお客様のご購入につながっているか","このページで確認できます（照合できた分のみ）。ウェブチャットは匿名のため、会話後の日数を問わずに同じお客様を追う方法は現在ありません。"],
       ["フォーム・メールのお問い合わせが減るか","このページには未反映です。週ごとの件数は LOWTEX 様側でご確認いただいています。"],
-      ["お客様がどんなことに困っているか","上の「お客様はどんなことに困っているか」で確認できます（11/16〜12/2）。"],
+      ["お客様がどんなことに困っているか","上の「お客様はどんなことに困っているか」で確認できます。"],
       ["海外のお客様の利用状況と、ご相談に答えられているか","上の「どの言語で相談されているか」で言語別の状況を確認できます。国・地域は取得できません。"]],
   tpT:"お客様はどんなことに困っているか", lgT:"どの言語で相談されているか",
-  anS:"11/16〜12/2 の固定集計（564件・動作確認を含む）。12/3 以降の会話は含まれず、上の期間指定・会話数とは一致しません",
+  anS:"{f}〜{t} の累計（{n}件・動作確認を含む）。上の期間指定は反映されません{x}", anX:"。{t} 以降の会話は次回の更新で反映されます",
   tp:["サイズ","商品比較・在庫","配送・返品・支払い","店舗・その他"], tpC:"サイズ相談",
   tmT:"いつ相談が来ているか", tm:["受付時間外","受付時間内"], tmC:"受付時間外", tmN:"チャット受付時間：11:00〜13:30・14:30〜18:00（曜日を問わず集計）", lgC:"日本語以外",
 
@@ -286,10 +286,10 @@ const I18N = {
   vpT:"PoC 評估觀點與本頁的掌握狀況", vpS:"目前正在看的 4 個觀點",
   vp:[["使用聊天的客人是否帶來購買","本頁可確認（僅限能比對到的部分）。網頁聊天為匿名，目前無法不限天數追蹤同一位客人。"],
       ["表單・Email 詢問是否減少","本頁尚未反映。每週件數由 LOWTEX 端確認中。"],
-      ["客人在煩惱什麼","可在上方「客人在煩惱什麼」確認（11/16〜12/2）。"],
+      ["客人在煩惱什麼","可在上方「客人在煩惱什麼」確認。"],
       ["海外客人的使用狀況，以及是否答得出來","可在上方「客人用什麼語言問」確認各語言狀況。無法取得國別。"]],
   tpT:"客人在煩惱什麼", lgT:"客人用什麼語言問",
-  anS:"11/16〜12/2 固定統計（564 件・含測試會話）。不含 12/3 以後的會話，不隨上方期間篩選，與上方會話數不一致屬正常",
+  anS:"{f}〜{t} 累計（{n} 件・含測試會話），不隨上方期間篩選{x}", anX:"。{t} 之後的會話將於下次更新納入",
   tp:["尺寸","商品比較・庫存","配送・退換貨・付款","店舖・其他"], tpC:"尺寸諮詢",
   tmT:"客人什麼時候來問", tm:["受理時間外","受理時間內"], tmC:"受理時間外", tmN:"聊天受理時間：11:00〜13:30・14:30〜18:00（不分平假日統計）", lgC:"非日語",
 
@@ -324,7 +324,7 @@ function presets(){
 }
 function applyLang(){
   document.documentElement.lang = lang === "zh" ? "zh-Hant" : "ja";
-  document.querySelectorAll("[data-i]").forEach(el => el.textContent = T(el.dataset.i));
+  document.querySelectorAll("[data-i]").forEach(el => el.textContent = el.dataset.i==="anS" ? "" : T(el.dataset.i));
   document.querySelectorAll("#lang button").forEach(b => b.classList.toggle("on", b.dataset.l === lang));
   document.title = T("title") + "｜Raccoon AI";
 }
@@ -449,9 +449,14 @@ function donut(labels, vals, cols, big, cap){
 }
 function renderAnalysis(){
   const C = ["#142572","#6B96EC","#D9771E","#C9CED6","#0F7B4C"];
-  $("topics").innerHTML = donut(T("tp"), [496,25,26,17], C, "87.9%", T("tpC"));
-  $("offh").innerHTML = donut(T("tm"), [402,162], [C[0],C[3]], "71.3%", T("tmC"));
-  $("langs").innerHTML = donut(T("lg"), [510,34,12,2,6], [C[3],C[0],C[1],C[2],C[4]], "9.6%", T("lgC"));
+  const A = D.analysis; if(!A) return;
+  const sum = a => a.reduce((x,y)=>x+y,0), P1 = (a,b) => (a/b*100).toFixed(1) + "%";
+  const n = A.total || sum(A.topics);
+  const note = fmt(T("anS"), {f: md(A.from), t: md(A.to), n, x: A.to < D.data_to ? fmt(T("anX"), {t: md(addDays(A.to,1))}) : ""});
+  document.querySelectorAll('[data-i="anS"]').forEach(el => el.textContent = note);
+  $("topics").innerHTML = donut(T("tp"), A.topics, C, P1(A.topics[0], sum(A.topics)), T("tpC"));
+  $("offh").innerHTML = donut(T("tm"), A.hours, [C[0],C[3]], P1(A.hours[0], sum(A.hours)), T("tmC"));
+  $("langs").innerHTML = donut(T("lg"), A.langs, [C[3],C[0],C[1],C[2],C[4]], P1(sum(A.langs)-A.langs[0], sum(A.langs)), T("lgC"));
 }
 function setRange(f, t){
   if(f > t) [f, t] = [t, f];
