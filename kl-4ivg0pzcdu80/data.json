@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "client": "KICKS LAB.",
-  "updated_at": "2026-12-07T09:16:30+09:00",
+  "updated_at": "2026-12-07T11:30:00+09:00",
   "data_from": "2026-11-16",
   "data_to": "2026-12-07",
   "blocks": [
@@ -334,8 +334,15 @@
   ],
   "orders": [
     {
-      "date": "2026-11-21",
-      "product": "KEEN JASPER NXIS RIDGE",
+      "date": "2026-11-16",
+      "product": "VANS LX OLD SKOOL 36 PEARLIZED",
+      "amount_jpy": 15950,
+      "match": "utm",
+      "note": "other_color_later"
+    },
+    {
+      "date": "2026-11-20",
+      "product": "KEEN JASPER NXIS RIDGE ／ KEEN WOMEN JASPER NXIS RIDGE",
       "amount_jpy": 37126,
       "match": "utm",
       "note": "incl_other_item"
@@ -348,20 +355,26 @@
     },
     {
       "date": "2026-11-23",
-      "product": "SALOMON XA PRO 3D",
-      "amount_jpy": 19800,
+      "product": "ON CLOUDMONSTER VOID",
+      "amount_jpy": 23100,
       "match": "time"
     },
     {
       "date": "2026-11-23",
-      "product": "ON CLOUDMONSTER VOID",
-      "amount_jpy": 23100,
+      "product": "SALOMON XA PRO 3D",
+      "amount_jpy": 19800,
       "match": "time"
     },
     {
       "date": "2026-11-27",
       "product": "VANS LX OLD SKOOL 36 PEARLIZED",
       "amount_jpy": 15950,
+      "match": "time"
+    },
+    {
+      "date": "2026-11-28",
+      "product": "SALOMON XT-6 -KICKS LAB. EXCLUSIVE-",
+      "amount_jpy": 28600,
       "match": "time",
       "note": "incl_other_item"
     },
@@ -372,23 +385,21 @@
       "match": "utm"
     },
     {
-      "date": "2026-11-28",
-      "product": "SALOMON XT-6 -KICKS LAB. EXCLUSIVE-",
-      "amount_jpy": 28600,
-      "match": "time",
-      "note": "incl_other_item"
-    },
-    {
-      "date": "2026-11-29",
-      "product": "VANS LX OLD SKOOL 36 PEARLIZED",
-      "amount_jpy": 15950,
-      "match": "utm",
-      "note": "other_color_later"
-    },
-    {
       "date": "2026-11-30",
       "product": "SALOMON XT-6",
       "amount_jpy": 29817,
+      "match": "utm"
+    },
+    {
+      "date": "2026-12-01",
+      "product": "ASICS SPORTSTYLE HYPERSYNC × JICHOI",
+      "amount_jpy": 19800,
+      "match": "time"
+    },
+    {
+      "date": "2026-12-02",
+      "product": "ASICS SPORTSTYLE HYPERSYNC × JICHOI",
+      "amount_jpy": 19800,
       "match": "utm"
     },
     {
@@ -405,18 +416,6 @@
     },
     {
       "date": "2026-12-04",
-      "product": "ASICS SPORTSTYLE HYPERSYNC × JICHOI",
-      "amount_jpy": 19800,
-      "match": "utm"
-    },
-    {
-      "date": "2026-12-04",
-      "product": "ASICS SPORTSTYLE HYPERSYNC × JICHOI",
-      "amount_jpy": 19800,
-      "match": "time"
-    },
-    {
-      "date": "2026-12-04",
       "product": "ON CLOUDMONSTER 1 WP (M)",
       "amount_jpy": 26950,
       "match": "utm"
@@ -425,8 +424,7 @@
       "date": "2026-12-05",
       "product": "SALOMON XT-4 OG GTX",
       "amount_jpy": 34100,
-      "match": "time",
-      "note": "incl_other_item"
+      "match": "time"
     }
   ],
   "settings": [
