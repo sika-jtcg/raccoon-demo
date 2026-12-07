@@ -1,9 +1,9 @@
 {
   "schema": 2,
   "client": "KICKS LAB.",
-  "updated_at": "2026-12-06T18:16:04+09:00",
+  "updated_at": "2026-12-07T09:16:30+09:00",
   "data_from": "2026-11-16",
-  "data_to": "2026-12-06",
+  "data_to": "2026-12-07",
   "blocks": [
     {
       "from": "2026-11-16",
@@ -289,8 +289,22 @@
       "from": "2026-12-06",
       "to": "2026-12-06",
       "button": {
-        "same": 14,
+        "same": 23,
         "other": 1,
+        "none": 0
+      },
+      "other": {
+        "same": 0,
+        "other": 0,
+        "none": 1
+      }
+    },
+    {
+      "from": "2026-12-07",
+      "to": "2026-12-07",
+      "button": {
+        "same": 8,
+        "other": 0,
         "none": 0
       },
       "other": {
@@ -407,6 +421,13 @@
       "product": "SALOMON XT-6",
       "amount_jpy": 29817,
       "match": "utm"
+    },
+    {
+      "date": "2026-12-06",
+      "product": "SALOMON XT-4 OG GTX",
+      "amount_jpy": 34100,
+      "match": "time",
+      "note": "incl_other_item"
     }
   ],
   "settings": [
