@@ -386,6 +386,12 @@
       "note": "other_color_later"
     },
     {
+      "date": "2026-11-30",
+      "product": "SALOMON XT-6",
+      "amount_jpy": 29817,
+      "match": "utm"
+    },
+    {
       "date": "2026-12-02",
       "product": "adidas SUPERSTAR II ／ adidas TOBACCO -JAPAN EXCLUSIVE-",
       "amount_jpy": 29150,
@@ -410,20 +416,13 @@
       "match": "time"
     },
     {
-      "date": "2026-12-05",
-      "product": "adidas SAMBA OG",
+      "date": "2026-12-04",
+      "product": "ON CLOUDMONSTER 1 WP (M)",
       "amount_jpy": 26950,
-      "match": "utm",
-      "note": "incl_other_item"
-    },
-    {
-      "date": "2026-12-05",
-      "product": "SALOMON XT-6",
-      "amount_jpy": 29817,
       "match": "utm"
     },
     {
-      "date": "2026-12-06",
+      "date": "2026-12-05",
       "product": "SALOMON XT-4 OG GTX",
       "amount_jpy": 34100,
       "match": "time",

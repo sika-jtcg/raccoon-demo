@@ -191,23 +191,23 @@ const I18N = {
  ja: {
   title:"KICKS LAB. 様　AI 接客ダッシュボード", autorefresh:"データは毎日 9:00・18:00（日本時間）に更新されます",
   updated:"データ更新", pending:"（更新待ち）", loadErr:"最新データを読み込めませんでした。前回のデータを表示しています。",
-  period:"集計期間", all:"全期間", wk1:"公開〜11/24", wk2:"11/25〜12/2", last7:"直近7日",
+  period:"集計期間", all:"全期間", wk1:"公開〜11/24", wk2:"11/25〜", last7:"直近7日",
   exTest:"御社・KICKS LAB. 様の動作確認の会話を除く",
   partial:"選択した期間の一部は日別の内訳がまだありません。会話の数値は {r} の合計で表示しています（ご購入・動作確認の件数は日別で反映）。",
   noData:"選択した期間のデータはまだありません。",
   k1:"お客様の発言があった会話", k1f:"うちボタン起点 {b}件（{p}）", k1t:"動作確認 {t}件を除外済み",
-  k2:"商品リンクを添えた会話", k2f:"全会話の {p}",
-  k3:"別の商品・複数商品をご提案", k3f:"全会話の {p}",
+  k2:"商品リンクを添えた会話", k2f:"動作確認を含む全会話 {n}件の {p}",
+  k3:"別の商品・複数商品をご提案", k3f:"動作確認を含む全会話 {n}件の {p}",
   k4:"AI 会話のあとのご購入", k4f:"計 {a}（うち AI リンク経由 {u}件）",
-  dailyT:"日別の会話数", dailyS:"お客様の最初の発言日（日本時間）／ボタン起点とそれ以外",
+  dailyT:"日別の会話数", dailyS:"お客様の最初の発言日（日本時間）／ボタン起点とそれ以外（動作確認を含む）",
   dailyWait:"日別の内訳は準備中です（現在は期間合計のみ）。", btn:"ボタン起点", oth:"それ以外", tests:"動作確認",
   entryT:"会話の入口", entryS:"「サイズにお困りの方はこちら」ボタン起点か、それ以外か",
   linkT:"AI が添えた商品リンクの中身", linkS:"会話数（入口別）",
   same:"閲覧中・指定の商品のみ", alt:"別の商品・複数商品を提案", none:"リンクなし",
   testNote:"※動作確認の会話は内訳が不明のため、この表には含まれます（{t}件）",
   ordT:"AI 会話のあとのご購入（Shopify 注文データとの照合）",
-  ordS:"AI のリンク経由、または会話後30分以内の再訪からのご購入。照合できたもののみ（最低限の件数）",
-  thDate:"注文日", thProd:"ご購入商品", thAmt:"注文金額（税・送料込）", thMatch:"照合方法", total:"合計",
+  ordS:"AI のリンク経由、または会話後30分以内の再訪からのご購入。照合できたもののみ（最低限の件数）。日付はお客様の最初の発言日（会話日）で、実際のご注文は翌日以降になる場合があります",
+  thDate:"会話日", thProd:"ご購入商品", thAmt:"注文金額（税・送料込）", thMatch:"照合方法", total:"合計",
   mUtm:"AI のリンク経由", mTime:"会話後 30分以内に同じ商品ページを訪問しご購入",
   split:"リンク経由 {u}件・それ以外 {o}件", noOrders:"この期間に照合できたご購入はありません。",
   other_color_later:"AI のご案内は同じモデルの別カラー。リンクを開いてから約13日後のご購入です",
@@ -234,35 +234,35 @@ const I18N = {
       ["お客様がどんなことに困っているか","上の「お客様はどんなことに困っているか」で確認できます（11/16〜12/2）。"],
       ["海外のお客様の利用状況と、ご相談に答えられているか","上の「どの言語で相談されているか」で言語別の状況を確認できます。国・地域は取得できません。"]],
   tpT:"お客様はどんなことに困っているか", lgT:"どの言語で相談されているか",
-  anS:"11/16〜12/2 の固定集計（564件・動作確認を含む）。上の期間指定は反映されません",
+  anS:"11/16〜12/2 の固定集計（564件・動作確認を含む）。12/3 以降の会話は含まれず、上の期間指定・会話数とは一致しません",
   tp:["サイズ","商品比較・在庫","配送・返品・支払い","店舗・その他"], tpC:"サイズ相談",
   tmT:"いつ相談が来ているか", tm:["受付時間外","受付時間内"], tmC:"受付時間外", tmN:"チャット受付時間：11:00〜13:30・14:30〜18:00（曜日を問わず集計）", lgC:"日本語以外",
 
   lg:["日本語","英語","中国語（繁体字）","韓国語","その他"], fgT:"日本語以外の会話 54件の内訳",
   fg:[["お客様と同じ言語で回答","47件（87.0%）"],["具体的な内容を回答","39件（72.2%）"],["回答できなかった","11件（20.4%）"],["有人対応へ引き継ぎ","3件（5.6%）"],["あいさつ・言語切替のみ","1件（1.9%）"]],
   lgN:"※お客様の入力文で分類。国・地域は取得できないため、海外のお客様の数とは一致しません。",
-  unit:"件", lc:"ja-JP"
+  unit:"件", lc:"ja-JP", today:"＊集計途中（更新時点まで）", tbU:"（動作確認のボタン起点内訳が不明な期間のため、ボタン起点・それ以外は概数）"
  },
  zh: {
   title:"KICKS LAB. AI 客服成效儀表板", autorefresh:"資料每天 9:00・18:00（日本時間）更新",
   updated:"資料更新", pending:"（待更新）", loadErr:"無法讀取最新資料，目前顯示上一次的資料。",
-  period:"統計期間", all:"全部期間", wk1:"上線〜11/24", wk2:"11/25〜12/2", last7:"最近 7 天",
+  period:"統計期間", all:"全部期間", wk1:"上線〜11/24", wk2:"11/25〜", last7:"最近 7 天",
   exTest:"排除 Eclect・KICKS LAB. 的測試會話",
   partial:"所選期間中有部分日期尚無每日明細，會話數字以 {r} 的合計顯示（購買與測試件數依日期計算）。",
   noData:"所選期間尚無資料。",
   k1:"客人有發言的會話", k1f:"其中按鈕開始 {b} 件（{p}）", k1t:"已排除測試 {t} 件",
-  k2:"附上商品連結的會話", k2f:"佔全部會話 {p}",
-  k3:"推薦其他商品・多項商品", k3f:"佔全部會話 {p}",
+  k2:"附上商品連結的會話", k2f:"佔含測試的全部會話 {n} 件的 {p}",
+  k3:"推薦其他商品・多項商品", k3f:"佔含測試的全部會話 {n} 件的 {p}",
   k4:"AI 對話後的購買", k4f:"合計 {a}（其中經 AI 連結 {u} 件）",
-  dailyT:"每日會話數", dailyS:"客人第一句發言日期（日本時間）／按鈕開始與其他",
+  dailyT:"每日會話數", dailyS:"客人第一句發言日期（日本時間）／按鈕開始與其他（含測試）",
   dailyWait:"每日明細準備中（目前只有期間合計）。", btn:"按鈕開始", oth:"其他", tests:"測試",
   entryT:"會話入口", entryS:"從「サイズにお困りの方はこちら（尺寸諮詢）」按鈕開始，或其他",
   linkT:"AI 附上的商品連結內容", linkS:"會話數（依入口）",
   same:"只附正在看的・指定的商品", alt:"推薦其他商品・多項商品", none:"沒有連結",
   testNote:"※測試會話無法拆分明細，因此本表包含在內（{t} 件）",
   ordT:"AI 對話後的購買（與 Shopify 訂單資料比對）",
-  ordS:"經 AI 連結，或對話後 30 分鐘內再訪的購買。只計算能比對到的訂單（最低件數）",
-  thDate:"訂單日期", thProd:"購買商品", thAmt:"訂單金額（含稅・運費）", thMatch:"比對方式", total:"合計",
+  ordS:"經 AI 連結，或對話後 30 分鐘內再訪的購買。只計算能比對到的訂單（最低件數）。日期為客人第一句發言日（對話日），實際下單可能在之後幾天",
+  thDate:"對話日期", thProd:"購買商品", thAmt:"訂單金額（含稅・運費）", thMatch:"比對方式", total:"合計",
   mUtm:"經 AI 連結", mTime:"對話後 30 分鐘內造訪同一商品頁並購買",
   split:"經連結 {u} 件・其他 {o} 件", noOrders:"此期間沒有比對到的購買。",
   other_color_later:"AI 介紹的是同款另一配色；點連結後約 13 天購買",
@@ -289,14 +289,14 @@ const I18N = {
       ["客人在煩惱什麼","可在上方「客人在煩惱什麼」確認（11/16〜12/2）。"],
       ["海外客人的使用狀況，以及是否答得出來","可在上方「客人用什麼語言問」確認各語言狀況。無法取得國別。"]],
   tpT:"客人在煩惱什麼", lgT:"客人用什麼語言問",
-  anS:"11/16〜12/2 固定統計（564 件・含測試會話），不隨上方期間篩選",
+  anS:"11/16〜12/2 固定統計（564 件・含測試會話）。不含 12/3 以後的會話，不隨上方期間篩選，與上方會話數不一致屬正常",
   tp:["尺寸","商品比較・庫存","配送・退換貨・付款","店舖・其他"], tpC:"尺寸諮詢",
   tmT:"客人什麼時候來問", tm:["受理時間外","受理時間內"], tmC:"受理時間外", tmN:"聊天受理時間：11:00〜13:30・14:30〜18:00（不分平假日統計）", lgC:"非日語",
 
   lg:["日語","英語","中文（繁體）","韓語","其他"], fgT:"非日語會話 54 件的內訳",
   fg:[["用客人的語言回答","47 件（87.0%）"],["有實質回答","39 件（72.2%）"],["答不出來","11 件（20.4%）"],["轉真人","3 件（5.6%）"],["僅打招呼・切換語言","1 件（1.9%）"]],
   lgN:"※依客人輸入內容分類。無法取得國別，因此不等於海外客人數。",
-  unit:"件", lc:"zh-TW"
+  unit:"件", lc:"zh-TW", today:"＊統計中（到更新時間為止）", tbU:"（此期間內測試的按鈕開始明細不明，按鈕開始・其他為概數）"
  }
 };
 const REFRESH_MS = 60*60*1000, STALE_H = 36;
@@ -319,7 +319,7 @@ let D = null, range = null, preset = "all";
 const T = k => I18N[lang][k] ?? k;
 
 function presets(){
-  const p = {all:[D.data_from, D.data_to], wk1:["2026-11-16","2026-11-24"], wk2:["2026-11-25","2026-12-02"], last7:[addDays(D.data_to,-6), D.data_to]};
+  const p = {all:[D.data_from, D.data_to], wk1:["2026-11-16","2026-11-24"], wk2:["2026-11-25", D.data_to], last7:[addDays(D.data_to,-6), D.data_to]};
   return p;
 }
 function applyLang(){
@@ -362,9 +362,9 @@ function render(){
   const oSum = orders.reduce((a,o)=>a+o.amount_jpy,0), oU = orders.filter(o=>o.match==="utm").length;
 
   $("k1").innerHTML = `${total}<small>${U}</small>`;
-  $("k1f").textContent = fmt(T("k1f"), {b: btn, p: pct(btn,total)}) + (ex && tTotal ? "・" + fmt(T("k1t"), {t:tTotal}) : "");
-  $("k2").innerHTML = `${withLink}<small>${U}</small>`; $("k2f").textContent = fmt(T("k2f"), {p: pct(withLink, linkBase)});
-  $("k3").innerHTML = `${alt}<small>${U}</small>`; $("k3f").textContent = fmt(T("k3f"), {p: pct(alt, linkBase)});
+  $("k1f").textContent = fmt(T("k1f"), {b: btn, p: pct(btn,total)}) + (ex && tTotal ? "・" + fmt(T("k1t"), {t:tTotal}) : "") + (ex && tTotal && !tKnownBtn ? T("tbU") : "");
+  $("k2").innerHTML = `${withLink}<small>${U}</small>`; $("k2f").textContent = fmt(T("k2f"), {n: linkBase, p: pct(withLink, linkBase)});
+  $("k3").innerHTML = `${alt}<small>${U}</small>`; $("k3f").textContent = fmt(T("k3f"), {n: linkBase, p: pct(alt, linkBase)});
   $("k4").innerHTML = `${orders.length}<small>${U}</small>`; $("k4f").textContent = fmt(T("k4f"), {a: yen(oSum), u: oU});
 
   // daily chart (only daily blocks)
@@ -380,9 +380,9 @@ function render(){
       const vb = b.button.same+b.button.other+b.button.none, vo = b.other.same+b.other.other+b.other.none;
       return {d, b:vb, o:vo, t:tc}; });
     const mx = Math.max(1, ...vals.map(v=>v.b+v.o));
-    dEl.innerHTML = `<div class="daily">${vals.map(v => `<div class="dcol" data-t="${md(v.d)}｜${T("btn")} ${v.b}${U}・${T("oth")} ${v.o}${U}${v.t?`・${T("tests")} ${v.t}${U}`:""}"><div class="n">${v.b+v.o||""}</div>${v.o?`<div class="s" style="height:${v.o/mx*140}px;background:var(--c-oth)"></div>`:""}${v.b?`<div class="s" style="height:${v.b/mx*140}px;background:var(--c-btn)"></div>`:""}</div>`).join("")}</div><div class="dlabels">${vals.map(v=>`<span>${md(v.d)}</span>`).join("")}</div>`;
+    dEl.innerHTML = `<div class="daily">${vals.map(v => `<div class="dcol" data-t="${md(v.d)}｜${T("btn")} ${v.b}${U}・${T("oth")} ${v.o}${U}${v.t?`・${T("tests")} ${v.t}${U}`:""}"><div class="n">${v.b+v.o||""}</div>${v.o?`<div class="s" style="height:${v.o/mx*140}px;background:var(--c-oth)"></div>`:""}${v.b?`<div class="s" style="height:${v.b/mx*140}px;background:var(--c-btn)"></div>`:""}</div>`).join("")}</div><div class="dlabels">${vals.map(v=>`<span>${md(v.d)}${v.d===D.updated_at.slice(0,10)?"＊":""}</span>`).join("")}</div>`;
     dEl.querySelectorAll(".dcol").forEach(c => hover(c, c.dataset.t));
-    dl.innerHTML = `<span><i style="background:var(--c-btn)"></i>${T("btn")}</span><span><i style="background:var(--c-oth)"></i>${T("oth")}</span>`;
+    dl.innerHTML = `<span><i style="background:var(--c-btn)"></i>${T("btn")}</span><span><i style="background:var(--c-oth)"></i>${T("oth")}</span>` + (days.includes(D.updated_at.slice(0,10)) ? `<span>${T("today")}</span>` : "");
   }
 
   // entry bar
