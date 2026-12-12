@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "client": "KICKS LAB.",
-  "updated_at": "2026-12-12T09:25:00+09:00",
+  "updated_at": "2026-12-12T18:15:00+09:00",
   "data_from": "2026-11-16",
   "data_to": "2026-12-12",
   "blocks": [
@@ -373,14 +373,14 @@
       "from": "2026-12-12",
       "to": "2026-12-12",
       "button": {
-        "same": 2,
+        "same": 10,
         "other": 0,
         "none": 0
       },
       "other": {
         "same": 1,
         "other": 0,
-        "none": 2
+        "none": 5
       }
     }
   ],
@@ -506,31 +506,36 @@
       "date": "2026-12-11",
       "product": "adidas TRX 80 -KICKS LAB. EXCLUSIVE-",
       "amount_jpy": 17028,
-      "match": "utm"
+      "match": "utm",
+      "note": "incl_other_item"
     },
     {
       "date": "2026-12-11",
       "product": "【先行予約】 adidas TRX 80 -KICKS LAB. EXCLUSIVE-",
       "amount_jpy": 17028,
-      "match": "utm"
+      "match": "utm",
+      "note": "incl_other_item"
     },
     {
       "date": "2026-12-11",
       "product": "adidas TRX 80 -KICKS LAB. EXCLUSIVE-",
       "amount_jpy": 12100,
-      "match": "time"
+      "match": "time",
+      "note": "incl_other_item"
     },
     {
       "date": "2026-12-11",
       "product": "【先行予約】 adidas TRX 80 -KICKS LAB. EXCLUSIVE-",
       "amount_jpy": 12100,
-      "match": "time"
+      "match": "time",
+      "note": "incl_other_item"
     },
     {
       "date": "2026-12-11",
       "product": "【先行予約】 adidas TRX 80 -KICKS LAB. EXCLUSIVE-",
       "amount_jpy": 17028,
-      "match": "time"
+      "match": "time",
+      "note": "incl_other_item"
     },
     {
       "date": "2026-12-11",
@@ -542,7 +547,8 @@
       "date": "2026-12-11",
       "product": "【先行予約】 adidas TRX 80 -KICKS LAB. EXCLUSIVE-",
       "amount_jpy": 11484,
-      "match": "time"
+      "match": "time",
+      "note": "incl_other_item"
     }
   ],
   "settings": [
@@ -573,20 +579,20 @@
   "analysis": {
     "from": "2026-11-16",
     "to": "2026-12-12",
-    "total": 859,
+    "total": 870,
     "topics": [
-      741,
-      41,
-      45,
-      32
+      748,
+      43,
+      46,
+      33
     ],
     "hours": [
-      600,
-      259
+      602,
+      268
     ],
     "langs": [
-      761,
-      68,
+      770,
+      70,
       16,
       4,
       10
