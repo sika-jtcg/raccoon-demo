@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "client": "KICKS LAB.",
-  "updated_at": "2026-12-13T09:20:00+09:00",
+  "updated_at": "2026-12-13T18:15:00+09:00",
   "data_from": "2026-11-16",
   "data_to": "2026-12-13",
   "blocks": [
@@ -387,7 +387,7 @@
       "from": "2026-12-13",
       "to": "2026-12-13",
       "button": {
-        "same": 15,
+        "same": 33,
         "other": 0,
         "none": 0
       },
@@ -565,9 +565,22 @@
       "note": "incl_other_item"
     },
     {
+      "date": "2026-12-11",
+      "product": "adidas STAN SMITH GTX",
+      "amount_jpy": 17600,
+      "match": "time"
+    },
+    {
       "date": "2026-12-13",
       "product": "【先行予約】 adidas TRX 80 -KICKS LAB. EXCLUSIVE-",
       "amount_jpy": 12100,
+      "match": "time",
+      "note": "incl_other_item"
+    },
+    {
+      "date": "2026-12-13",
+      "product": "【先行予約】 adidas TRX 80 -KICKS LAB. EXCLUSIVE-",
+      "amount_jpy": 11716,
       "match": "time",
       "note": "incl_other_item"
     }
@@ -600,20 +613,20 @@
   "analysis": {
     "from": "2026-11-16",
     "to": "2026-12-13",
-    "total": 896,
+    "total": 914,
     "topics": [
-      771,
+      788,
       43,
-      48,
+      49,
       34
     ],
     "hours": [
-      628,
-      268
+      636,
+      278
     ],
     "langs": [
-      795,
-      71,
+      812,
+      72,
       16,
       4,
       10
