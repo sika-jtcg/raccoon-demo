@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "client": "KICKS LAB.",
-  "updated_at": "2026-12-15T18:10:00+09:00",
+  "updated_at": "2026-12-16T09:06:00+09:00",
   "data_from": "2026-11-16",
   "data_to": "2026-12-15",
   "blocks": [
@@ -415,13 +415,13 @@
       "from": "2026-12-15",
       "to": "2026-12-15",
       "button": {
-        "same": 6,
+        "same": 15,
         "other": 0,
         "none": 0
       },
       "other": {
         "same": 0,
-        "other": 0,
+        "other": 2,
         "none": 0
       }
     }
@@ -611,6 +611,19 @@
       "amount_jpy": 11716,
       "match": "time",
       "note": "incl_other_item"
+    },
+    {
+      "date": "2026-12-14",
+      "product": "【先行予約】 adidas TRX 80 -KICKS LAB. EXCLUSIVE-",
+      "amount_jpy": 11888,
+      "match": "time",
+      "note": "incl_other_item"
+    },
+    {
+      "date": "2026-12-15",
+      "product": "adidas STAN SMITH GTX",
+      "amount_jpy": 19356,
+      "match": "utm"
     }
   ],
   "settings": [
@@ -641,20 +654,20 @@
   "analysis": {
     "from": "2026-11-16",
     "to": "2026-12-15",
-    "total": 970,
+    "total": 981,
     "topics": [
-      838,
+      847,
       46,
       51,
-      35
+      37
     ],
     "hours": [
-      685,
-      285
+      688,
+      293
     ],
     "langs": [
-      862,
-      77,
+      872,
+      78,
       16,
       5,
       10
