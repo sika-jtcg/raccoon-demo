@@ -1,9 +1,9 @@
 {
   "schema": 2,
   "client": "KICKS LAB.",
-  "updated_at": "2026-12-16T09:06:00+09:00",
+  "updated_at": "2026-12-16T09:16:00+09:00",
   "data_from": "2026-11-16",
-  "data_to": "2026-12-15",
+  "data_to": "2026-12-16",
   "blocks": [
     {
       "from": "2026-11-16",
@@ -415,13 +415,27 @@
       "from": "2026-12-15",
       "to": "2026-12-15",
       "button": {
-        "same": 15,
+        "same": 28,
         "other": 0,
         "none": 0
       },
       "other": {
         "same": 0,
         "other": 2,
+        "none": 1
+      }
+    },
+    {
+      "from": "2026-12-16",
+      "to": "2026-12-16",
+      "button": {
+        "same": 6,
+        "other": 0,
+        "none": 0
+      },
+      "other": {
+        "same": 0,
+        "other": 0,
         "none": 0
       }
     }
@@ -620,6 +634,12 @@
       "note": "incl_other_item"
     },
     {
+      "date": "2026-12-14",
+      "product": "KEEN UNEEK CHUKKA WK",
+      "amount_jpy": 28050,
+      "match": "time"
+    },
+    {
       "date": "2026-12-15",
       "product": "adidas STAN SMITH GTX",
       "amount_jpy": 19356,
@@ -653,21 +673,21 @@
   ],
   "analysis": {
     "from": "2026-11-16",
-    "to": "2026-12-15",
-    "total": 981,
+    "to": "2026-12-16",
+    "total": 1001,
     "topics": [
-      847,
-      46,
-      51,
+      864,
+      47,
+      53,
       37
     ],
     "hours": [
-      688,
+      708,
       293
     ],
     "langs": [
-      872,
-      78,
+      890,
+      80,
       16,
       5,
       10
