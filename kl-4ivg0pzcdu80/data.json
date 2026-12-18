@@ -576,36 +576,31 @@
       "date": "2026-12-11",
       "product": "adidas TRX 80 -KICKS LAB. EXCLUSIVE-",
       "amount_jpy": 17028,
-      "match": "utm",
-      "note": "incl_other_item"
+      "match": "utm"
     },
     {
       "date": "2026-12-11",
       "product": "【先行予約】 adidas TRX 80 -KICKS LAB. EXCLUSIVE-",
       "amount_jpy": 17028,
-      "match": "utm",
-      "note": "incl_other_item"
+      "match": "utm"
     },
     {
       "date": "2026-12-11",
       "product": "adidas TRX 80 -KICKS LAB. EXCLUSIVE-",
       "amount_jpy": 12100,
-      "match": "time",
-      "note": "incl_other_item"
+      "match": "time"
     },
     {
       "date": "2026-12-11",
       "product": "【先行予約】 adidas TRX 80 -KICKS LAB. EXCLUSIVE-",
       "amount_jpy": 12100,
-      "match": "time",
-      "note": "incl_other_item"
+      "match": "time"
     },
     {
       "date": "2026-12-11",
       "product": "【先行予約】 adidas TRX 80 -KICKS LAB. EXCLUSIVE-",
       "amount_jpy": 17028,
-      "match": "time",
-      "note": "incl_other_item"
+      "match": "time"
     },
     {
       "date": "2026-12-11",
@@ -617,8 +612,7 @@
       "date": "2026-12-11",
       "product": "【先行予約】 adidas TRX 80 -KICKS LAB. EXCLUSIVE-",
       "amount_jpy": 11484,
-      "match": "time",
-      "note": "incl_other_item"
+      "match": "time"
     },
     {
       "date": "2026-12-11",
@@ -627,25 +621,28 @@
       "match": "time"
     },
     {
+      "date": "2026-12-11",
+      "product": "【先行予約】 adidas TRX 80 -KICKS LAB. EXCLUSIVE-",
+      "amount_jpy": 12100,
+      "match": "time"
+    },
+    {
       "date": "2026-12-13",
       "product": "【先行予約】 adidas TRX 80 -KICKS LAB. EXCLUSIVE-",
       "amount_jpy": 12100,
-      "match": "time",
-      "note": "incl_other_item"
+      "match": "time"
     },
     {
       "date": "2026-12-13",
       "product": "【先行予約】 adidas TRX 80 -KICKS LAB. EXCLUSIVE-",
       "amount_jpy": 11716,
-      "match": "time",
-      "note": "incl_other_item"
+      "match": "time"
     },
     {
       "date": "2026-12-14",
       "product": "【先行予約】 adidas TRX 80 -KICKS LAB. EXCLUSIVE-",
       "amount_jpy": 11888,
-      "match": "time",
-      "note": "incl_other_item"
+      "match": "time"
     },
     {
       "date": "2026-12-14",
