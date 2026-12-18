@@ -1,9 +1,9 @@
 {
   "schema": 2,
   "client": "KICKS LAB.",
-  "updated_at": "2026-12-18T09:12:00+09:00",
+  "updated_at": "2026-12-18T15:07:27+09:00",
   "data_from": "2026-11-16",
-  "data_to": "2026-12-17",
+  "data_to": "2026-12-18",
   "blocks": [
     {
       "from": "2026-11-16",
@@ -452,6 +452,20 @@
         "other": 0,
         "none": 1
       }
+    },
+    {
+      "from": "2026-12-18",
+      "to": "2026-12-18",
+      "button": {
+        "same": 0,
+        "other": 0,
+        "none": 0
+      },
+      "other": {
+        "same": 0,
+        "other": 0,
+        "none": 0
+      }
     }
   ],
   "tests": [
@@ -515,8 +529,7 @@
       "date": "2026-11-28",
       "product": "SALOMON XT-6 -KICKS LAB. EXCLUSIVE-",
       "amount_jpy": 28600,
-      "match": "time",
-      "note": "incl_other_item"
+      "match": "time"
     },
     {
       "date": "2026-11-28",
@@ -574,44 +587,8 @@
     },
     {
       "date": "2026-12-11",
-      "product": "adidas TRX 80 -KICKS LAB. EXCLUSIVE-",
-      "amount_jpy": 17028,
-      "match": "utm"
-    },
-    {
-      "date": "2026-12-11",
-      "product": "【先行予約】 adidas TRX 80 -KICKS LAB. EXCLUSIVE-",
-      "amount_jpy": 17028,
-      "match": "utm"
-    },
-    {
-      "date": "2026-12-11",
-      "product": "adidas TRX 80 -KICKS LAB. EXCLUSIVE-",
-      "amount_jpy": 12100,
-      "match": "time"
-    },
-    {
-      "date": "2026-12-11",
-      "product": "【先行予約】 adidas TRX 80 -KICKS LAB. EXCLUSIVE-",
-      "amount_jpy": 12100,
-      "match": "time"
-    },
-    {
-      "date": "2026-12-11",
-      "product": "【先行予約】 adidas TRX 80 -KICKS LAB. EXCLUSIVE-",
-      "amount_jpy": 17028,
-      "match": "time"
-    },
-    {
-      "date": "2026-12-11",
       "product": "adidas SAMBA OG MULE W",
       "amount_jpy": 19800,
-      "match": "time"
-    },
-    {
-      "date": "2026-12-11",
-      "product": "【先行予約】 adidas TRX 80 -KICKS LAB. EXCLUSIVE-",
-      "amount_jpy": 11484,
       "match": "time"
     },
     {
@@ -622,15 +599,45 @@
     },
     {
       "date": "2026-12-11",
+      "product": "adidas TRX 80 -KICKS LAB. EXCLUSIVE-",
+      "amount_jpy": 12100,
+      "match": "time"
+    },
+    {
+      "date": "2026-12-11",
+      "product": "adidas TRX 80 -KICKS LAB. EXCLUSIVE-",
+      "amount_jpy": 17028,
+      "match": "utm"
+    },
+    {
+      "date": "2026-12-11",
+      "product": "【先行予約】 adidas TRX 80 -KICKS LAB. EXCLUSIVE-",
+      "amount_jpy": 11484,
+      "match": "time"
+    },
+    {
+      "date": "2026-12-11",
       "product": "【先行予約】 adidas TRX 80 -KICKS LAB. EXCLUSIVE-",
       "amount_jpy": 12100,
       "match": "time"
     },
     {
-      "date": "2026-12-13",
+      "date": "2026-12-11",
       "product": "【先行予約】 adidas TRX 80 -KICKS LAB. EXCLUSIVE-",
       "amount_jpy": 12100,
       "match": "time"
+    },
+    {
+      "date": "2026-12-11",
+      "product": "【先行予約】 adidas TRX 80 -KICKS LAB. EXCLUSIVE-",
+      "amount_jpy": 17028,
+      "match": "time"
+    },
+    {
+      "date": "2026-12-11",
+      "product": "【先行予約】 adidas TRX 80 -KICKS LAB. EXCLUSIVE-",
+      "amount_jpy": 17028,
+      "match": "utm"
     },
     {
       "date": "2026-12-13",
@@ -639,15 +646,27 @@
       "match": "time"
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-13",
       "product": "【先行予約】 adidas TRX 80 -KICKS LAB. EXCLUSIVE-",
-      "amount_jpy": 11888,
+      "amount_jpy": 12100,
       "match": "time"
     },
     {
       "date": "2026-12-14",
       "product": "KEEN UNEEK CHUKKA WK",
       "amount_jpy": 28050,
+      "match": "time"
+    },
+    {
+      "date": "2026-12-14",
+      "product": "NIKE AIR MAX GOADOME LOW SP",
+      "amount_jpy": 20680,
+      "match": "time"
+    },
+    {
+      "date": "2026-12-14",
+      "product": "【先行予約】 adidas TRX 80 -KICKS LAB. EXCLUSIVE-",
+      "amount_jpy": 11888,
       "match": "time"
     },
     {
@@ -684,7 +703,7 @@
   ],
   "analysis": {
     "from": "2026-11-16",
-    "to": "2026-12-17",
+    "to": "2026-12-18",
     "total": 1027,
     "topics": [
       885,
