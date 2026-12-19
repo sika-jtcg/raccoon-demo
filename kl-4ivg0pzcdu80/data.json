@@ -1,9 +1,9 @@
 {
   "schema": 2,
   "client": "KICKS LAB.",
-  "updated_at": "2026-12-18T18:10:00+09:00",
+  "updated_at": "2026-12-19T09:15:00+09:00",
   "data_from": "2026-11-16",
-  "data_to": "2026-12-18",
+  "data_to": "2026-12-19",
   "blocks": [
     {
       "from": "2026-11-16",
@@ -466,6 +466,20 @@
         "other": 0,
         "none": 0
       }
+    },
+    {
+      "from": "2026-12-19",
+      "to": "2026-12-19",
+      "button": {
+        "same": 0,
+        "other": 0,
+        "none": 0
+      },
+      "other": {
+        "same": 0,
+        "other": 0,
+        "none": 0
+      }
     }
   ],
   "tests": [
@@ -640,6 +654,12 @@
       "match": "utm"
     },
     {
+      "date": "2026-12-11",
+      "product": "KEEN UNEEK CHUKKA WK",
+      "amount_jpy": 28600,
+      "match": "time"
+    },
+    {
       "date": "2026-12-13",
       "product": "【先行予約】 adidas TRX 80 -KICKS LAB. EXCLUSIVE-",
       "amount_jpy": 11716,
@@ -674,6 +694,12 @@
       "product": "adidas STAN SMITH GTX",
       "amount_jpy": 19356,
       "match": "utm"
+    },
+    {
+      "date": "2026-12-15",
+      "product": "adidas TRX 80 -KICKS LAB. EXCLUSIVE-",
+      "amount_jpy": 11550,
+      "match": "time"
     }
   ],
   "settings": [
@@ -703,7 +729,7 @@
   ],
   "analysis": {
     "from": "2026-11-16",
-    "to": "2026-12-18",
+    "to": "2026-12-19",
     "total": 1027,
     "topics": [
       885,
