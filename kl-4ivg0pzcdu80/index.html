@@ -189,7 +189,7 @@ footer{color:var(--muted);font-size:11.5px;margin-top:22px;line-height:1.7}
 <script>
 const I18N = {
  ja: {
-  title:"KICKS LAB. 様　AI 接客ダッシュボード", autorefresh:"データは毎日 9:00・18:00（日本時間）に更新されます",
+  title:"KICKS LAB. 様　AI 接客ダッシュボード", autorefresh:"データの更新は 2026/12/20 で終了しました",
   updated:"データ更新", pending:"（更新待ち）", loadErr:"最新データを読み込めませんでした。前回のデータを表示しています。",
   period:"集計期間", all:"全期間", wk1:"公開〜11/24", wk2:"11/25〜", last7:"直近7日",
   exTest:"御社・KICKS LAB. 様の動作確認の会話を除く",
@@ -244,7 +244,7 @@ const I18N = {
   unit:"件", lc:"ja-JP", today:"＊集計途中（更新時点まで）", tbU:"（動作確認のボタン起点内訳が不明な期間のため、ボタン起点・それ以外は概数）"
  },
  zh: {
-  title:"KICKS LAB. AI 客服成效儀表板", autorefresh:"資料每天 9:00・18:00（日本時間）更新",
+  title:"KICKS LAB. AI 客服成效儀表板", autorefresh:"資料更新已於 2026/12/20 終了",
   updated:"資料更新", pending:"（待更新）", loadErr:"無法讀取最新資料，目前顯示上一次的資料。",
   period:"統計期間", all:"全部期間", wk1:"上線〜11/24", wk2:"11/25〜", last7:"最近 7 天",
   exTest:"排除 Eclect・KICKS LAB. 的測試會話",
@@ -299,7 +299,7 @@ const I18N = {
   unit:"件", lc:"zh-TW", today:"＊統計中（到更新時間為止）", tbU:"（此期間內測試的按鈕開始明細不明，按鈕開始・其他為概數）"
  }
 };
-const REFRESH_MS = 60*60*1000, STALE_H = 36;
+const REFRESH_MS = 60*60*1000, STALE_H = Infinity; // 2026-12-20 更新終了
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const fmt = (s, o) => s.replace(/\{(\w)\}/g, (_, k) => o[k]);
