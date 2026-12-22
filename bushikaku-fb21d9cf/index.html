@@ -16,6 +16,13 @@
   }
   .demo-bar .tag { font-size: 11px; padding: 2px 8px; border: 1px solid currentColor; border-radius: 999px; }
   .demo-bar .note { margin-left: auto; font-size: 11px; opacity: .75; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .demo-bar .sp { display: none; }
+  @media (max-width: 640px) {
+    .demo-bar { gap: 8px; padding: 0 12px; }
+    .demo-bar .tag { white-space: nowrap; }
+    .demo-bar .pc, .demo-bar .note { display: none; }
+    .demo-bar .sp { display: block; font-size: 12px; line-height: 1.35; }
+  }
   .status { position: fixed; inset: var(--bar-h) 0 0 0; display: flex; align-items: center; justify-content: center; color: #555; font-size: 14px; padding: 16px; text-align: center; }
 
   /* Widget を全画面化：浮動ボタンは隠し、対話ウィンドウをバーの下いっぱいに広げる */
@@ -39,7 +46,8 @@
 <body>
   <div class="demo-bar">
     <span class="tag">デモ</span>
-    <strong>Raccoon AI × バス比較なび 向け AI接客・AIカスタマーサポート</strong>
+    <strong class="pc">Raccoon AI × バス比較なび 向け AI接客・AIカスタマーサポート</strong>
+    <span class="sp">バス比較なび 向け 提案用デモ（Raccoon AI）<br>※公式サイトではありません</span>
     <span class="note">※ 本ページは提案用デモです（バス比較なび 公式サイトではありません）</span>
   </div>
   <div class="status" id="status">読み込み中…</div>
