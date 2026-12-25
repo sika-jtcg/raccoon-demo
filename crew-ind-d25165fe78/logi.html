@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>物流・運送業の配車と連絡を、AI 社員と。｜Raccoon AI Crew × LINE WORKS</title><link rel="icon" type="image/svg+xml" href="assets/raccoon-icon.svg"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+.duo{position:absolute;top:270px;width:688px}.duo .shot{width:688px;height:330px;object-fit:contain;object-position:top;background:#F3F5F5}.duo p{margin-top:18px;font-size:20px;color:var(--sub);text-align:center}
+.pd .kicker,.pd h1.t,.pd .lead{position:static;width:auto}.pd h1.t{font-size:48px}.pd .side{position:static;width:190px;gap:5px}.pd .pf .lab{font-size:14px}.pd .tag{margin:0;padding:1px 8px;font-size:11px}.pd .srcnote{left:auto;right:56px;top:112px;bottom:auto}
+:root{--navy:#142572;--blue:#3557D6;--sky:#6B96EC;--line:#DCE3F5;--ink:#1B2240;--sub:#5A6385;--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#E9ECF5;overflow:hidden;font-family:"Noto Sans JP",sans-serif;color:var(--ink)}
+#stage{position:absolute;width:1600px;height:900px;left:50%;top:50%;transform-origin:center center}
+.slide{position:absolute;inset:0;background:#fff;overflow:hidden;opacity:0;visibility:hidden;transition:opacity .4s var(--ease),visibility .4s}
+.slide.active{opacity:1;visibility:visible}
+.slide::before{content:"";position:absolute;right:-220px;top:-260px;width:720px;height:720px;border-radius:50%;background:radial-gradient(circle at 30% 30%,rgba(107,150,236,.2),rgba(107,150,236,0) 70%);pointer-events:none}
+.slide::after{content:"";position:absolute;left:-180px;bottom:-260px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(109,74,255,.09),rgba(109,74,255,0) 70%);pointer-events:none}
+.kicker{position:absolute;left:88px;top:56px;font-size:18px;font-weight:700;color:var(--blue);letter-spacing:.08em}
+h1.t{position:absolute;left:88px;top:92px;width:1424px;font-size:44px;font-weight:900;line-height:1.3;color:var(--navy)}
+h1.t em{font-style:normal;color:var(--blue)}
+.lead{position:absolute;left:88px;top:170px;font-size:22px;color:var(--sub)}
+.brandbar{position:absolute;right:56px;top:40px;height:28px}
+.pg{position:absolute;right:56px;bottom:22px;font-size:14px;color:#98A0BC}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 10px 30px rgba(20,37,114,.08)}
+.box{position:absolute;padding:34px}
+.box .no{font-weight:900;color:var(--blue);font-size:20px;margin-bottom:12px;letter-spacing:.06em}
+.box h3{font-size:30px;color:var(--navy);font-weight:900;margin-bottom:20px}
+.box p{font-size:21px;line-height:1.9;color:var(--sub)}
+.box p b{color:var(--navy)}
+.box ul{list-style:none;font-size:23px;line-height:1.6}
+.box li{margin-bottom:18px;padding-left:28px;position:relative}
+.box li::before{content:"●";position:absolute;left:0;color:var(--sky);font-size:13px;top:5px}
+.box h3.ok{color:var(--blue)}.box h3.ng{color:#B26A00}
+.warm{background:#FFF8EA;border-color:#FFE3A6}
+.summary{position:absolute;left:88px;right:88px;bottom:62px;background:var(--navy);color:#fff;border-radius:14px;padding:17px 28px;font-size:22px;font-weight:700}
+.summary b{color:#FFD36B}
+.a{opacity:0;transform:translateY(22px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
+.a.l{transform:translateX(-36px)}.a.r{transform:translateX(36px)}.a.z{transform:scale(.88)}
+.slide.active .a{opacity:1;transform:none}
+.slide.active .d1{transition-delay:.1s}.slide.active .d2{transition-delay:.2s}.slide.active .d3{transition-delay:.32s}.slide.active .d4{transition-delay:.44s}.slide.active .d5{transition-delay:.56s}.slide.active .d6{transition-delay:.68s}.slide.active .d7{transition-delay:.8s}.slide.active .d8{transition-delay:.92s}.slide.active .d9{transition-delay:1.04s}
+.center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.cover{background:linear-gradient(135deg,#fff 0%,#F2F5FF 55%,#E6ECFF 100%)}
+.ttl{font-size:56px;font-weight:900;color:var(--navy);line-height:1.45;margin-top:44px}
+.tag{margin-top:40px;padding:15px 46px;border-radius:999px;background:var(--navy);color:#fff;font-size:24px;font-weight:700}
+.who{margin-top:40px;font-size:19px;color:var(--sub)}
+.ag{position:absolute;left:88px;width:1424px;height:92px;display:flex;align-items:center;gap:30px;border:1px solid var(--line);border-radius:16px;padding:0 30px;background:#fff}
+.agn{width:52px;height:52px;border-radius:50%;background:var(--blue);color:#fff;font-weight:900;font-size:22px;display:grid;place-items:center}
+.agt{width:380px;font-size:28px;font-weight:900;color:var(--navy)}
+.agd{flex:1;font-size:19px;color:var(--sub)}
+.agm{font-size:28px;font-weight:900;color:var(--blue)}
+.stat{position:absolute;left:88px;top:240px;display:flex;gap:120px}
+.stat .big{font-size:110px;font-weight:900;color:var(--blue);line-height:1}
+.stat small{font-size:34px}.stat p{font-size:19px;color:var(--sub);margin-top:12px;line-height:1.7}
+.store{position:absolute;left:88px;width:420px;height:100px;border-radius:18px;background:#F3F6FF;border:1px solid var(--line);display:grid;place-items:center;font-size:23px;font-weight:700}
+.store.hl{background:#FFF1DB;border-color:#FFD68A}
+.arr{position:absolute;top:418px;font-size:64px;color:#F2A516;font-weight:900}
+.jc{position:absolute;left:660px;top:300px;width:300px;height:340px;border-radius:26px;background:var(--navy);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center}
+.jc img{width:80px;background:#fff;border-radius:50%;padding:12px}.jc b{font-size:34px}.jc span{font-size:21px;line-height:1.7}
+.hq{position:absolute;left:1150px;top:340px;width:362px;height:260px;padding:34px}
+.hq h3{font-size:28px;color:var(--navy);margin-bottom:18px}.hq p{font-size:22px;line-height:1.9;color:var(--sub)}
+.secbg{background:var(--navy);color:#fff}.secbg .brandbar{display:none}
+.sec{position:absolute;left:140px;top:250px}
+.secno{font-size:26px;font-weight:700;color:var(--sky);letter-spacing:.2em}
+.sect{font-size:96px;font-weight:900;margin-top:18px}
+.secsub{font-size:28px;opacity:.85;margin-top:22px}
+.secmin{display:inline-block;margin-top:50px;border:2px solid var(--sky);border-radius:99px;padding:8px 34px;font-size:24px;font-weight:700}
+.step{position:absolute;width:452px;height:200px;padding:28px 30px}
+.step .no{font-weight:900;color:var(--blue);font-size:18px;letter-spacing:.08em}
+.step h3{font-size:28px;color:var(--navy);font-weight:900;margin:12px 0 10px}.step p{font-size:19px;color:var(--sub)}
+.shotwrap{position:absolute;left:88px;top:190px;width:1000px;height:640px;display:flex;align-items:center;justify-content:center}
+.shot{display:block;max-width:100%;max-height:640px;border-radius:12px;border:1px solid #D9DEEE;box-shadow:0 20px 50px rgba(20,37,114,.16);background:#fff}
+.shotwrap>.shot{width:100%;height:100%;object-fit:contain;border:none;box-shadow:none;background:transparent;filter:drop-shadow(0 16px 30px rgba(20,37,114,.18))}
+.stack{position:relative;margin-right:40px}
+.side{position:absolute;left:1124px;top:210px;width:388px;display:flex;flex-direction:column;gap:18px}
+.point{padding:22px 26px}.point h3{font-size:21px;color:var(--blue);font-weight:900;margin-bottom:8px}.point p{font-size:20px;line-height:1.7}
+.srcnote{position:absolute;left:88px;bottom:22px;font-size:14px;color:#98A0BC}
+.rep{position:absolute;left:88px;width:1424px;display:flex;align-items:center;gap:40px}
+.rep b{width:260px;font-size:28px;color:var(--navy)}.rep .shot{width:1050px}
+.gov{position:absolute;width:700px;height:200px;padding:32px}
+.gov h3{font-size:28px;color:var(--navy);font-weight:900;margin-bottom:14px}.gov p{font-size:21px;line-height:1.8;color:var(--sub)}
+.qa{position:absolute;left:88px;width:1424px;height:120px;display:flex;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff}
+.qa .q{width:500px;background:#EEF2FF;color:var(--navy);font-size:23px;font-weight:900;display:flex;align-items:center;padding:0 30px}
+.qa .an{flex:1;font-size:21px;line-height:1.7;display:flex;align-items:center;padding:0 30px}
+#nav{position:fixed;bottom:12px;left:50%;transform:translateX(-50%);display:flex;gap:10px;align-items:center;background:rgba(20,37,114,.88);color:#fff;border-radius:99px;padding:6px 14px;font-size:13px;z-index:10;opacity:.15}
+#nav:hover{opacity:1}
+#nav button{background:none;border:none;color:#fff;font-size:14px;cursor:pointer;padding:4px 8px}
+#prog{position:fixed;left:0;top:0;height:4px;background:linear-gradient(90deg,var(--sky),var(--blue));z-index:10;transition:width .4s}
+#notes{position:fixed;left:0;right:0;bottom:0;max-height:38%;overflow:auto;background:rgba(16,20,44,.95);color:#fff;font-size:18px;line-height:1.9;padding:20px 40px;white-space:pre-wrap;display:none;z-index:9}
+
+
+.lw{position:absolute;background:#fff;border:1px solid #DDE3EC;border-radius:16px;box-shadow:0 18px 44px rgba(20,37,114,.14);overflow:hidden;display:flex;flex-direction:column}
+.lwh{display:flex;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #EAEDF2;font-weight:700;font-size:17px;color:#111}
+.lwh img{width:24px}
+.lwb{flex:1;padding:16px 20px;display:flex;flex-direction:column;gap:12px;font-size:19px;line-height:1.6;color:#111;overflow:hidden}
+.lw .m{display:flex;gap:10px;align-items:flex-start}.lw .m.me{justify-content:flex-end}
+.lw .m>img,.lw .m>i{width:34px;height:34px;border-radius:50%;flex:none}
+.lw .m>i{background:#C9D2E3;color:#fff;font-style:normal;display:flex;align-items:center;justify-content:center;font-size:15px}
+.lw small{font-size:12px;color:#777;display:block;margin-bottom:3px}
+.lw .bb{background:#F1F2F6;border-radius:4px 16px 16px 16px;padding:9px 14px}
+.lw .me .bb{background:#C2ECFF;border-radius:16px 4px 16px 16px;max-width:86%}
+.lw table{border-collapse:collapse;margin:6px 0;font-size:17px;background:#fff}
+.lw td,.lw th{border:1px solid #DDE3EC;padding:4px 12px;text-align:left}
+.lw th{background:#E8EDF8}
+.apps{position:absolute;right:56px;top:96px;display:flex;gap:12px}
+.apps span{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid #DCE3F5;border-radius:999px;padding:8px 16px;font-size:15px;font-weight:700;box-shadow:0 6px 16px rgba(20,37,114,.08)}
+.apps img{width:22px;height:22px;object-fit:contain}
+
+
+#nav{left:auto;right:130px;transform:none;opacity:.12}
+.cv .lg{position:absolute;left:88px;top:72px;width:250px}
+.cv .for{position:absolute;left:88px;top:222px;display:flex;align-items:center;gap:18px;font-size:17px;font-weight:700;color:var(--blue);letter-spacing:.28em}.cv .for i{width:56px;height:2px;background:var(--blue)}
+.cv h1{position:absolute;left:88px;top:262px;width:790px;font-size:54px;line-height:1.35;font-weight:700;color:var(--navy);letter-spacing:.01em;white-space:nowrap}.cv h1 span{display:block;font-size:96px;font-weight:900;line-height:1.3;letter-spacing:.02em;margin-left:-4px}
+.cv h1 em,.ttl em{font-style:normal;color:var(--blue)}
+.cv .sb{position:absolute;left:88px;top:500px;font-size:23px;color:var(--sub)}
+.cv .tg{position:absolute;left:88px;top:574px;padding:13px 34px;border-radius:99px;background:var(--navy);color:#fff;font-size:21px;font-weight:700}
+.cv .co{position:absolute;left:88px;bottom:62px;font-size:18px;color:var(--sub)}
+.st{position:absolute;left:88px;top:250px;width:560px;height:480px;border-radius:22px;background:var(--navy);color:#fff;padding:54px 44px}
+.st .n{font-size:104px;font-weight:900;line-height:1.1;white-space:nowrap}.st .n.s{font-size:78px}.st small{font-size:40px;margin-left:6px}
+.st p{font-size:24px;line-height:1.7;margin-top:34px;font-weight:700}
+.im{position:absolute;left:684px;width:828px;height:148px;padding:24px 32px}.im h3{font-size:26px;color:var(--navy);font-weight:900;margin-bottom:8px}.im p{font-size:20px;line-height:1.65;color:var(--sub)}
+.ba{position:absolute;top:210px;width:690px;height:560px;border-radius:20px;padding:32px 36px;border:1px solid var(--line);background:#F5F6FA}
+.ba.af{background:#EDF2FF;border-color:#C3D1F7}.ba h3{font-size:25px;font-weight:900;color:var(--sub);margin-bottom:24px}.ba.af h3{color:var(--blue)}
+.ba div{display:flex;align-items:center;gap:18px;background:#fff;border-radius:14px;padding:0 24px;height:92px;margin-bottom:16px;font-size:23px;font-weight:700;color:var(--ink)}
+.ba i{font-style:normal;flex:none;width:40px;height:40px;border-radius:50%;background:#C6CCDC;color:#fff;font-size:18px;display:grid;place-items:center}.ba.af i{background:var(--blue)}
+.tl{position:absolute;top:210px;width:338px;height:560px}.tl .tm{font-size:25px;font-weight:900;color:var(--blue);text-align:center}
+.tl .dt{width:22px;height:22px;border-radius:50%;background:var(--blue);margin:14px auto 22px;border:4px solid #fff;box-shadow:0 0 0 3px var(--blue)}
+.tl .bx{height:440px;padding:28px 26px}.tl h3{font-size:24px;font-weight:900;color:var(--navy);line-height:1.45;height:78px}
+.tl .ak{background:#C2ECFF;border-radius:16px 4px 16px 16px;padding:14px 16px;font-size:19px;line-height:1.6;height:124px;margin:14px 0 20px}
+.tl .rs{font-size:15px;color:var(--sub)}.tl .rs b{display:block;font-size:20px;color:var(--navy);margin-top:4px;line-height:1.5}
+.ln{position:absolute;left:200px;width:1200px;top:273px;height:4px;background:#C3D1F7}
+.rt{position:absolute;left:88px;top:205px;width:1424px;border-collapse:separate;border-spacing:0 12px}
+.rt th{font-size:18px;color:var(--sub);text-align:left;padding:0 26px 2px}
+.rt td{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);height:116px;padding:0 26px;font-size:21px}
+.rt td:first-child{border-left:1px solid var(--line);border-radius:16px 0 0 16px;font-weight:900;font-size:24px;color:var(--navy);width:250px}
+.rt td:last-child{border-right:1px solid var(--line);border-radius:0 16px 16px 0;font-weight:700;color:var(--blue);width:380px}
+.rt span{display:inline-block;background:#C2ECFF;border-radius:16px 4px 16px 16px;padding:10px 18px}
+.gp{top:210px;width:456px;height:500px}
+.pl{position:absolute;top:210px;width:456px;height:300px;padding:30px 32px}.pl .no{font-weight:900;color:var(--blue);font-size:19px;letter-spacing:.04em}.pl h3{font-size:28px;color:var(--navy);font-weight:900;margin:10px 0 16px}.pl p{font-size:20px;line-height:1.75;color:var(--sub)}
+.kp{position:absolute;left:88px;top:545px;width:1424px;height:190px;border-radius:18px;background:#EDF2FF;padding:26px 32px}.kp h3{font-size:21px;color:var(--blue);font-weight:900;margin-bottom:18px}.kp div{display:flex;gap:18px}.kp span{flex:1;background:#fff;border-radius:12px;height:78px;display:grid;place-items:center;font-size:20px;font-weight:700;color:var(--navy);text-align:center}
+.st{display:flex;flex-direction:column;justify-content:center}
+.lw.big .lwb{font-size:25px;gap:20px;padding:24px 26px}.lw.big table{font-size:22px}.lw.big td,.lw.big th{padding:8px 18px}.lw.big small{font-size:14px}.lw.big .m>img,.lw.big .m>i{width:42px;height:42px}.lw.big .me .bb{max-width:92%}
+.lw.mid .lwb{font-size:21.5px;gap:15px}.lw.mid table{font-size:19.5px}.lw.mid td,.lw.mid th{padding:6px 15px}
+.po{display:none!important}
+@page{size:1600px 900px;margin:0}
+@media print{html,body{height:auto;overflow:visible;background:#fff}#stage{position:static;transform:none!important;height:auto}
+.slide{position:relative;inset:auto;width:1600px;height:900px;opacity:1!important;visibility:visible!important;break-after:page;break-inside:avoid;transition:none}
+.slide .a{opacity:1!important;transform:none!important;transition:none!important}#nav,#prog,#notes,.so{display:none!important}.po{display:block!important}
+.card,.lw,.shot{box-shadow:none!important;filter:none!important}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+
+#lang{position:absolute;right:236px;top:35px;z-index:20;display:flex;border:1px solid #C3D1F7;border-radius:99px;background:#fff;overflow:hidden;font-size:15px;font-weight:700;line-height:1}
+#lang a,#lang b{padding:10px 16px;text-decoration:none;color:#5B678F}#lang b{background:#3557D6;color:#fff}#lang a:hover{background:#EDF2FF}
+@media print{#lang{display:none!important}}
+</style></head><body><div id="prog"></div><div id="stage"><div id="lang"><b>日本語</b><a data-l href="logi_zh.html">中文</a></div>
+<section class="slide cover cv"><img class="lg a" src="assets/raccoon-logo.svg"><div class="for a d1"><i></i>LOGISTICS</div><h1 class="a d2"><span>物流・運送業の</span>配車と連絡を、<em>AI 社員と。</em></h1><div class="sb a d3">遅れの把握から荷主への連絡まで、すばやく</div><div class="tg a d4">LINE WORKS で使う Raccoon AI Crew</div><div class="co a d5">Raccoon AI合同会社</div><div class="lw a r d4 mid" style="left:890px;top:225px;width:620px;height:430px"><div class="lwh"><img src="assets/logo_lineworks.png">ラクーン 運輸　配車センター</div><div class="lwb"><div class="m me"><div class="bb">@Jayce 今日の遅れと変更をまとめて</div></div><div class="m"><img src="assets/raccoon-icon.svg"><div><small>Jayce（ジェイス）</small><div class="bb"><table><tr><th>営業所</th><th>状況</th><th>内容</th></tr><tr><td>東京</td><td>予定どおり</td><td>全車出発済み</td></tr><tr><td>埼玉</td><td><b style='color:#E5484D'>遅れ</b></td><td>2号車、約40分</td></tr><tr><td>千葉</td><td>変更</td><td>1件を明日に</td></tr></table></div></div></div></div></div><div class="pg" style="bottom:62px">画面は活用イメージです</div></section>
+<section class="slide "><div class="kicker a">物流・運送業の状況</div><h1 class="t a d1">輸送力が限られる物流業では、<em>連絡と集計</em>の効率化が鍵になります</h1><div class="st a l d2"><div class="n s">最大約25<small>%</small></div><p>何も施策を講じなかった場合に、<br>2030年度に不足する可能性がある<br>輸送力の割合</p></div><div class="card im a r d3" style="top:250px"><h3>電話が配車に集中する</h3><p>遅延や変更の連絡を受けながら、書き留めて、次の手配も進めることになります。</p></div><div class="card im a r d4" style="top:416px"><h3>荷主への連絡文を毎回作る</h3><p>用件は似ていても、宛先と状況に合わせて1件ずつ書いています。</p></div><div class="card im a r d5" style="top:582px"><h3>実績の集計が夕方に残る</h3><p>便数、遅れ、変更を営業所ごとに集め、表に転記しています。</p></div><div class="srcnote">出典：国土交通省「2030年度に想定される輸送力不足への対応方針」（平均では約7%）</div></section>
+<section class="slide "><div class="kicker a">BEFORE / AFTER</div><h1 class="t a d1">物流業の遅延対応を、<em>把握から荷主連絡まで</em>つなげます</h1><div class="ba a l d2" style="left:88px"><h3>これまでの流れ（例）</h3><div><i>1</i>営業所からの電話を順番に受ける</div><div><i>2</i>内容をメモし、配車表に書き写す</div><div><i>3</i>荷主ごとに連絡文を作る</div><div><i>4</i>1日の終わりに実績を集計する</div></div><div class="ba af a r d4" style="left:822px"><h3>Jayce に頼む場合</h3><div><i>1</i>各営業所はいつものグループに報告</div><div><i>2</i>配車担当が Jayce に「まとめて」と依頼</div><div><i>3</i>続けて連絡文と実績表も依頼</div></div><div class="srcnote">業務の流れの例です</div></section>
+<section class="slide "><div class="kicker a">RACCOON AI CREW</div><h1 class="t a d1">AI の社員を、<em>職場のチャット</em>に迎えるサービスです</h1><div class="card box a d3" style="left:88px;top:270px;width:456px;height:430px"><div class="no">01</div><h3>AI の社員</h3><p>名前と役割を持つ AI が、チームの一員として LINE WORKS のトークルームに参加します。</p></div><div class="card box a d4" style="left:572px;top:270px;width:456px;height:430px"><div class="no">02</div><h3>話しかけるだけ</h3><p>新しい画面や操作を覚える必要はありません。同僚に頼む言葉で、<b>@メンション</b>して依頼します。</p></div><div class="card box a d5" style="left:1056px;top:270px;width:456px;height:430px"><div class="no">03</div><h3>業務システムとつなぐ</h3><p>Google スプレッドシート、Zendesk、Notion などとつなぐと、調べる・まとめる範囲が広がります。</p></div><div class="summary a d7">新しいツールを増やすのではなく、<b>いつものトーク</b>に働き手が1人増えるイメージです</div></section>
+<section class="slide "><div class="kicker a">AI 社員 JAYCE</div><h1 class="t a d1">現場の報告を読み、頼まれたときに<em>1つにまとめます</em></h1><div class="store a l d2" style="top:290px">東京営業所｜全車 予定どおり</div><div class="store a l d3" style="top:420px">埼玉営業所｜2号車 約40分遅れ</div><div class="store a l d4" style="top:550px">千葉営業所｜午後便を明日に変更</div><div class="arr a d4" style="left:540px">→</div><div class="jc a z d5"><img src="assets/raccoon-icon.svg"><b>Jayce</b><span>各グループを読み<br>状況をまとめる</span></div><div class="arr a d6" style="left:1010px">→</div><div class="card hq a r d7"><h3>配車センター</h3><p>「今日の遅れと変更を<br>まとめて」と頼む</p></div><div class="srcnote">ラクーン 運輸（運送 3営業所・架空）の例です</div><div class="summary a d8">社外への送信や、人が決めることは、<b>担当者が確認してから</b>実行します</div></section>
+<section class="slide "><div class="kicker a">使う場面</div><h1 class="t a d1">出発から締めまで、<em>1日の運行</em>に沿って使えます</h1><div class="ln a d1"></div><div class="tl a d2" style="left:88px"><div class="tm">朝の出発時</div><div class="dt"></div><div class="card bx"><h3>出発を報告する</h3><div class="ak">全車、予定どおり出発しました</div><div class="rs">結果<b>営業所のグループに残る</b></div></div></div><div class="tl a d3" style="left:450px"><div class="tm">日中</div><div class="dt"></div><div class="card bx"><h3>遅れと変更をまとめる</h3><div class="ak">今日の遅れと変更をまとめて</div><div class="rs">結果<b>営業所別の一覧</b></div></div></div><div class="tl a d4" style="left:812px"><div class="tm">15時</div><div class="dt"></div><div class="card bx"><h3>到着を確認する</h3><div class="ak">15時に、2号車の到着確認をリマインドして</div><div class="rs">結果<b>指定時刻の自動投稿</b></div></div></div><div class="tl a d5" style="left:1174px"><div class="tm">夕方</div><div class="dt"></div><div class="card bx"><h3>実績を集計する</h3><div class="ak">今日の便数と遅れを Excel にして</div><div class="rs">結果<b>運行実績の Excel</b></div></div></div><div class="srcnote">ラクーン 運輸（運送 3営業所・架空）の例です</div></section>
+<section class="slide "><div class="kicker a">活用シーン 1</div><h1 class="t a d1">各営業所は、<em>いつものグループ</em>に書くだけです</h1><div class="lw a d2 big" style="left:88px;top:210px;width:456px;height:440px"><div class="lwh"><img src="assets/logo_lineworks.png">東京営業所</div><div class="lwb"><div class="m"><i>運</i><div><small>運行管理</small><div class="bb">本日の24便、全車予定どおり出発しました。</div></div></div></div></div><div class="lw a d3 big" style="left:572px;top:210px;width:456px;height:440px"><div class="lwh"><img src="assets/logo_lineworks.png">埼玉営業所</div><div class="lwb"><div class="m"><i>運</i><div><small>運行管理</small><div class="bb">2号車が渋滞のため、到着が約40分遅れる見込みです。運転手には停車中に確認しました。</div></div></div></div></div><div class="lw a d4 big" style="left:1056px;top:210px;width:456px;height:440px"><div class="lwh"><img src="assets/logo_lineworks.png">千葉営業所</div><div class="lwb"><div class="m"><i>運</i><div><small>運行管理</small><div class="bb">午後便の1件、荷主様のご都合で明日に変更になりました。</div></div></div></div></div><div class="srcnote">活用イメージです。会社名・人名・数値は架空です</div><div class="summary a d6">書き込みは<b>営業所の担当者</b>が行うため、運転中の操作は必要ありません</div></section>
+<section class="slide "><div class="kicker a">活用シーン 2</div><h1 class="t a d1">3営業所の<em>遅れと変更</em>が、1つの一覧になります</h1><div class="lw a d3 mid" style="left:88px;top:190px;width:1036px;height:630px"><div class="lwh"><img src="assets/logo_lineworks.png">配車センター</div><div class="lwb"><div class="m me"><div class="bb">@Jayce 東京・埼玉・千葉の営業所の、今日の遅れと変更をまとめて。対応が必要なものも教えて。</div></div><div class="m"><img src="assets/raccoon-icon.svg"><div><small>Jayce（ジェイス）</small><div class="bb">本日の運行状況です。<table><tr><th>営業所</th><th>状況</th><th>内容</th><th>必要な対応</th></tr><tr><td>東京</td><td><b style='color:#1B8A5A'>予定どおり</b></td><td>24便、全車出発済み</td><td>なし</td></tr><tr><td>埼玉</td><td><b style='color:#E5484D'>遅れ</b></td><td>2号車、渋滞で約40分</td><td>荷主へ到着見込みを連絡</td></tr><tr><td>千葉</td><td><b>変更</b></td><td>午後便1件を明日に</td><td>明日の配車に追加</td></tr></table>先に連絡が必要なのは、埼玉営業所の2号車です。</div></div></div></div></div><div class="card box a d4" style="left:1152px;top:190px;width:360px;height:185px;padding:22px 26px"><h3>3つに整理</h3><p>予定どおり・遅れ・<br>変更を区別</p></div><div class="card box a d5" style="left:1152px;top:395px;width:360px;height:185px;padding:22px 26px"><h3>対応が分かる</h3><p>次に必要な作業を<br>一緒に表示</p></div><div class="card box a d6" style="left:1152px;top:600px;width:360px;height:185px;padding:22px 26px"><h3>優先順位</h3><p>先に連絡する便を<br>示します</p></div><div class="srcnote">活用イメージです。会社名・人名・数値は架空です</div></section>
+<section class="slide "><div class="kicker a">活用シーン 3</div><h1 class="t a d1"><em>荷主への連絡文</em>を、状況に合わせて作ります</h1><div class="lw a d3 " style="left:88px;top:190px;width:1036px;height:630px"><div class="lwh"><img src="assets/logo_lineworks.png">配車センター</div><div class="lwb"><div class="m me"><div class="bb">@Jayce 埼玉の2号車の遅れを、荷主に伝える文を作って。到着予定は14時から14時40分に変更。</div></div><div class="m"><img src="assets/raccoon-icon.svg"><div><small>Jayce（ジェイス）</small><div class="bb">件名：本日の配送 到着予定時刻の変更について<br><br>いつもお世話になっております。ラクーン 運輸です。<br>本日の配送につきまして、道路の渋滞により、到着が約40分遅れる見込みです。<br><br><b>変更前：14時00分　→　変更後：14時40分ごろ</b><br><br>ご迷惑をおかけし、誠に申し訳ございません。到着時刻がさらに変わる場合は、改めてご連絡いたします。</div></div></div><div class="m me"><div class="bb">電話で伝える短い言い方も作って。</div></div><div class="m"><img src="assets/raccoon-icon.svg"><div><small>Jayce（ジェイス）</small><div class="bb">「お世話になっております。本日のお荷物ですが、渋滞のため、到着が14時40分ごろになる見込みです。ご迷惑をおかけし、申し訳ございません」</div></div></div></div></div><div class="card box a d4" style="left:1152px;top:190px;width:360px;height:185px;padding:22px 26px"><h3>必要な情報を整理</h3><p>理由、変更前後の時刻、<br>おわびを1通に</p></div><div class="card box a d5" style="left:1152px;top:395px;width:360px;height:185px;padding:22px 26px"><h3>電話用も</h3><p>同じ内容を<br>話し言葉に変更</p></div><div class="card box a d6" style="left:1152px;top:600px;width:360px;height:185px;padding:22px 26px"><h3>送るのは担当者</h3><p>時刻を確かめてから<br>荷主へ連絡</p></div><div class="srcnote">活用イメージです。会社名・人名・数値は架空です</div></section>
+<section class="slide "><div class="kicker a">活用シーン 4</div><h1 class="t a d1">到着の時刻に、<em>確認をリマインド</em>します</h1><div class="lw a d3 big" style="left:88px;top:190px;width:1036px;height:630px"><div class="lwh"><img src="assets/logo_lineworks.png">埼玉営業所</div><div class="lwb"><div class="m me"><div class="bb">@Jayce 今日の15時に、このグループに2号車の到着確認のリマインドを送って。</div></div><div class="m"><img src="assets/raccoon-icon.svg"><div><small>Jayce（ジェイス）</small><div class="bb">承知しました。本日 15:00 に、このグループへ到着確認のリマインドを送ります。</div></div></div><div class="m"><img src="assets/raccoon-icon.svg"><div><small>Jayce（ジェイス）</small><div class="bb">2号車の到着確認のリマインドです。<br>納品が完了しましたら、到着時刻をこのグループへご報告ください。</div></div></div></div></div><div class="card box a d4" style="left:1152px;top:190px;width:360px;height:185px;padding:22px 26px"><h3>頼み方</h3><p>時刻と内容を<br>文章で伝えるだけ</p></div><div class="card box a d5" style="left:1152px;top:395px;width:360px;height:185px;padding:22px 26px"><h3>届く場所</h3><p>依頼したグループに<br>そのまま投稿</p></div><div class="card box a d6" style="left:1152px;top:600px;width:360px;height:185px;padding:22px 26px"><h3>場面</h3><p>到着、点呼、<br>日報の締切などに</p></div><div class="srcnote">活用イメージです。会社名・人名・数値は架空です</div></section>
+<section class="slide "><div class="kicker a">活用シーン 5</div><h1 class="t a d1">1日の実績を集計して、<em>Excel ファイル</em>で返します</h1><div class="lw a d3 " style="left:88px;top:190px;width:1036px;height:630px"><div class="lwh"><img src="assets/logo_lineworks.png">配車センター</div><div class="lwb"><div class="m me"><div class="bb">@Jayce 今日の便数と遅れを営業所ごとにまとめて。（各営業所の報告を貼り付け）</div></div><div class="m"><img src="assets/raccoon-icon.svg"><div><small>Jayce（ジェイス）</small><div class="bb">本日の運行実績は、合計 <b>57便</b>、遅れ <b>1件</b>、変更 <b>1件</b>です。<table><tr><th>営業所</th><th>便数</th><th>遅れ</th><th>変更</th><th>備考</th></tr><tr><td>東京</td><td>24</td><td>0</td><td>0</td><td>全車予定どおり</td></tr><tr><td>埼玉</td><td>18</td><td><b style='color:#E5484D'>1</b></td><td>0</td><td>2号車、渋滞で約40分</td></tr><tr><td>千葉</td><td>15</td><td>0</td><td><b>1</b></td><td>午後便を明日に変更</td></tr><tr><td><b>合計</b></td><td><b>57</b></td><td><b>1</b></td><td><b>1</b></td><td></td></tr></table></div></div></div><div class="m me"><div class="bb">Excel ファイルにして、ここに送って。</div></div><div class="m"><img src="assets/raccoon-icon.svg"><div><small>Jayce（ジェイス）</small><div class="bb">📎 <b>運行実績_1225.xlsx</b></div></div></div></div></div><div class="card box a d4" style="left:1152px;top:190px;width:360px;height:185px;padding:22px 26px"><h3>集計</h3><p>便数、遅れ、変更を<br>営業所ごとに計算</p></div><div class="card box a d5" style="left:1152px;top:395px;width:360px;height:185px;padding:22px 26px"><h3>理由も残る</h3><p>遅れの原因を<br>備考に整理</p></div><div class="card box a d6" style="left:1152px;top:600px;width:360px;height:185px;padding:22px 26px"><h3>ファイル</h3><p>Excel が<br>トークに届きます</p></div><div class="srcnote">活用イメージです。会社名・人名・数値は架空です</div></section>
+<section class="slide "><div class="kicker a">活用シーン 6</div><h1 class="t a d1">荷物の破損のお電話も、<em>返し方から報告文まで</em></h1><div class="lw a d3 " style="left:88px;top:190px;width:1036px;height:630px"><div class="lwh"><img src="assets/logo_lineworks.png">東京営業所</div><div class="lwb"><div class="m me"><div class="bb">@Jayce 「届いた箱がつぶれていた」とお電話がありました。返し方、対応の手順、社内への報告文を作って。</div></div><div class="m"><img src="assets/raccoon-icon.svg"><div><small>Jayce（ジェイス）</small><div class="bb"><b>1. 電話での返し方</b><br>「ご迷惑をおかけし、大変申し訳ございません。すぐに状況を確認し、折り返しご連絡いたします。伝票番号と、中の商品の状態をお伺いできますでしょうか」<br><br><b>2. 対応の手順</b><br>伝票番号と中身の確認 → 写真の依頼 → 営業所と運転手へ確認 → 荷主へ報告<br><br><b>3. 社内への報告文</b><br>件名：【荷物破損】お届け先からのお申し出について<br>お届けした箱がつぶれていたとお電話をいただきました。伝票番号と中身の状態を確認し、折り返しご連絡する予定です</div></div></div></div></div><div class="card box a d4" style="left:1152px;top:190px;width:360px;height:185px;padding:22px 26px"><h3>場面</h3><p>担当者が不在でも<br>最初の対応をそろえる</p></div><div class="card box a d5" style="left:1152px;top:395px;width:360px;height:185px;padding:22px 26px"><h3>出てくるもの</h3><p>トーク例・手順・<br>報告文の3点</p></div><div class="card box a d6" style="left:1152px;top:600px;width:360px;height:185px;padding:22px 26px"><h3>確認</h3><p>補償の判断は<br>社内の規程に沿って</p></div><div class="srcnote">活用イメージです。会社名・人名・数値は架空です</div></section>
+<section class="slide "><div class="kicker a">活用シーン 7</div><h1 class="t a d1">社内のルールから、<em>新人向けの確認テスト</em>を作ります</h1><div class="lw a d3 mid" style="left:88px;top:190px;width:1036px;height:630px"><div class="lwh"><img src="assets/logo_lineworks.png">教育担当</div><div class="lwb"><div class="m me"><div class="bb">@Jayce 遅延連絡のルールです。遅れそうなときは、安全な場所に停車してから営業所へ連絡する。伝えるのは現在地、理由、到着見込み。このルールで、新人向けの確認テストを2問、答えと理由つきで作って。</div></div><div class="m"><img src="assets/raccoon-icon.svg"><div><small>Jayce（ジェイス）</small><div class="bb"><b>第1問</b>　渋滞で到着が遅れそうです。営業所へ連絡する前に、最初にすることは何ですか？<br><b>第2問</b>　営業所へ伝える3つの内容は何ですか？<br><br><b>答え</b><br>1：安全な場所に停車する（運転しながらの連絡は、事故につながるため）<br>2：現在地、遅れの理由、到着見込み（配車センターが、荷主への連絡と次の手配を進めるため）</div></div></div></div></div><div class="card box a d4" style="left:1152px;top:190px;width:360px;height:185px;padding:22px 26px"><h3>自社のルールで</h3><p>貼り付けたルールを<br>もとに出題</p></div><div class="card box a d5" style="left:1152px;top:395px;width:360px;height:185px;padding:22px 26px"><h3>理由つき</h3><p>安全上の理由も<br>一緒に説明</p></div><div class="card box a d6" style="left:1152px;top:600px;width:360px;height:185px;padding:22px 26px"><h3>使い方</h3><p>入社時の研修や<br>定期の安全教育に</p></div><div class="srcnote">活用イメージです。会社名・人名・数値は架空です</div></section>
+<section class="slide "><div class="kicker a">役割ごとの使い方</div><h1 class="t a d1">物流・運送業の各担当者が、<em>自分の言葉</em>で頼めます</h1><table class="rt a d2"><tr><th>担当</th><th>日々の業務</th><th>頼み方の例</th><th>返ってくるもの</th></tr><tr><td>配車担当</td><td>遅れと変更の把握</td><td><span>今日の遅れと変更をまとめて</span></td><td>営業所別の一覧、必要な対応</td></tr><tr><td>営業・荷主窓口</td><td>荷主への連絡</td><td><span>2号車の遅れを伝える文を作って</span></td><td>連絡文、電話用の言い方</td></tr><tr><td>運行管理</td><td>1日の実績集計</td><td><span>便数と遅れを Excel にして</span></td><td>運行実績の Excel</td></tr><tr><td>教育担当</td><td>新人・安全教育</td><td><span>このルールで確認テストを作って</span></td><td>問題、答え、理由</td></tr></table></section>
+<section class="slide "><div class="kicker a">安心して使うために</div><h1 class="t a d1">社内に広げるための<em>権限・承認・記録</em></h1><div class="card gov a d3" style="left:88px;top:260px"><h3>組織図で権限を設定</h3><p>部署・ロールごとに「誰が何を聞けるか」を設定。個人単位の例外にも対応。</p></div><div class="card gov a d4" style="left:812px;top:260px"><h3>全社ポリシーを優先</h3><p>「財務データは経理のみ」「社外送信は承認制」などを全社に一括適用。</p></div><div class="card gov a d5" style="left:88px;top:490px"><h3>操作は3段階</h3><p>AI 社員の各操作を「自動実行」「上長承認」「無効」から選ぶ。</p></div><div class="card gov a d6" style="left:812px;top:490px"><h3>記録が残る</h3><p>誰が何を聞き、何を回答・拒否したかが監査ログに残る。</p></div><div class="summary a d8">利用状況と料金の画面は、<b>オーナー権限</b>の方だけが開けます</div></section>
+<section class="slide "><div class="kicker a">導入の手順</div><h1 class="t a d1">導入は<em>6ステップ</em>。管理者の操作は最初の4つです</h1><div class="card step a d2" style="left:88px;top:270px"><div class="no">STEP 1</div><h3>アプリを開く</h3><p>管理者画面の「アプリ」</p></div><div class="card step a d3" style="left:574px;top:270px"><div class="no">STEP 2</div><h3>Jayce を追加</h3><p>詳細ページで「追加する」</p></div><div class="card step a d4" style="left:1060px;top:270px"><div class="no">STEP 3</div><h3>権限と規約に同意</h3><p>4つのアクセス権限</p></div><div class="card step a d5" style="left:88px;top:500px"><div class="no">STEP 4</div><h3>利用メンバーを選ぶ</h3><p>保存して追加完了</p></div><div class="card step a d6" style="left:574px;top:500px"><div class="no">STEP 5</div><h3>トークルームに招待</h3><p>「Bot招待」で Jayce を選ぶ</p></div><div class="card step a d7" style="left:1060px;top:500px"><div class="no">STEP 6</div><h3>@で話しかける</h3><p>いつもの言葉で依頼するだけ</p></div><div class="summary a d9">必要なもの：LINE WORKS の<b>管理者権限</b>（STEP 1〜4）</div></section>
+<section class="slide "><div class="kicker a">STEP 2 / 6</div><h1 class="t a d1">詳細ページで「追加する」を押します</h1><div class="shotwrap a l d2"><img class="shot" src="assets/s2.png" alt="" style=""></div><div class="side"><div class="card point a r d3"><h3>提供元</h3><p>Raccoon AI合同会社</p></div><div class="card point a r d4"><h3>対象プラン</h3><p>フリー・スタンダード・<br>アドバンスト</p></div><div class="card point a r d5"><h3>アプリの追加</h3><p>無料。Crew の利用料は<br>別途ご案内します</p></div></div><div class="srcnote">2026年12月14日の LINE WORKS 実画面です</div></section>
+<section class="slide "><div class="kicker a">STEP 5 / 6</div><h1 class="t a d1">トークルームに Jayce を招待します</h1><div class="shotwrap a l d2"><div style="display:flex;gap:28px;align-items:center"><img class="shot" src="assets/s5a.png" alt="" style="width:300px"><img class="shot" src="assets/s5b.png" alt="" style="width:650px"></div></div><div class="side"><div class="card point a r d3"><h3>操作</h3><p>右上の「︙」→<br><b>Bot招待</b></p></div><div class="card point a r d4"><h3>選ぶ</h3><p><b>Jayce（ジェイス）</b>に<br>チェックして OK</p></div></div><div class="srcnote">2026年12月14日の LINE WORKS 実画面です（一部を編集して表示）</div></section>
+<section class="slide "><div class="kicker a">始め方の例</div><h1 class="t a d1">まずは<em>小さな範囲</em>で、効果を確かめます</h1><div class="card pl a d2" style="left:88px"><div class="no">準備</div><h3>対象を決める</h3><p>対象：配車センターと2〜3営業所<br>Jayce を追加し、報告が集まるグループに招待します。</p></div><div class="card pl a d3" style="left:572px"><div class="no">試す（2週間）</div><h3>いつもの業務で使う</h3><p>報告の書き方は変えずに、まとめと連絡文の作成を Jayce に頼みます。</p></div><div class="card pl a d4" style="left:1056px"><div class="no">広げる</div><h3>結果を見て判断する</h3><p>かかった時間を導入前と比べ、使う拠点と業務を決めます。</p></div><div class="kp a d6"><h3>導入の前後で比べる項目</h3><div><span>遅れの報告から荷主連絡までの時間</span><span>配車センターが受けた電話の件数</span><span>実績集計にかけた時間</span></div></div></section>
+<section class="slide "><div class="kicker a">Q&A</div><h1 class="t a d1">よくいただくご質問</h1><div class="qa a d2" style="top:215px;height:127px"><div class="q">ドライバーが運転中に操作することはありますか？</div><div class="an">ありません。営業所の担当者がグループに書き込む使い方を想定しています。ドライバーが使う場合も、停車中や休憩中の入力をルールにしてください。</div></div><div class="qa a d3" style="top:360px;height:127px"><div class="q">毎日、自動でまとめてくれますか？</div><div class="an">各グループの報告は、担当者が頼んだときにまとめます。時刻を決めたリマインドは、依頼したグループに自動で投稿されます。</div></div><div class="qa a d4" style="top:505px;height:127px"><div class="q">社外の方がいるトークでも使えますか？</div><div class="an">社内メンバーのトークルームでご利用いただけます。社外への連絡は、Jayce が作った下書きを担当者が確認して送ります。</div></div><div class="qa a d5" style="top:650px;height:127px"><div class="q">情報の見え方や、誤送信が心配です</div><div class="an">組織図に沿って権限を設定し、社外への送信は承認制にできます。操作は記録に残ります。</div></div></section>
+<section class="slide "><div class="kicker a">COMPANY</div><h1 class="t a d1">会話型 AI ソリューション <em>Raccoon AI</em></h1><div class="lead a d2">すべての会話を、ビジネスチャンスに。</div><div class="stat" style="gap:56px;top:262px"><div class="a d3"><div class="big" style="font-size:92px">6<small>市場</small></div><p>台湾・日本・シンガポール<br>タイ・韓国・香港</p></div><div class="a d4"><div class="big" style="font-size:92px">1,500<small>+社</small></div><p>導入ブランド数</p></div><div class="a d5"><div class="big" style="font-size:92px">80<small>%</small></div><p>AI 解決率</p></div></div><svg class="a d4" viewBox="0 0 640 340" style="position:absolute;left:932px;top:150px;width:580px;height:330px">
+      <rect x="0" y="0" width="640" height="340" rx="22" fill="#F3F6FF" stroke="#DCE3F5"/>
+      <g fill="#D6DEF5"><circle cx="120" cy="80" r="3"/></g>
+      <path d="M330 210 Q 380 120 420 95" class="draw" stroke="#3557D6" stroke-width="2.5" fill="none" style="--len:200"/>
+      <path d="M330 210 Q 430 150 470 145" class="draw" stroke="#3557D6" stroke-width="2.5" fill="none" style="--len:200"/>
+      <path d="M330 210 Q 260 210 230 240" class="draw" stroke="#3557D6" stroke-width="2.5" fill="none" style="--len:200"/>
+      <path d="M330 210 Q 300 270 270 305" class="draw" stroke="#3557D6" stroke-width="2.5" fill="none" style="--len:200"/>
+      <path d="M330 210 Q 360 230 380 228" class="draw" stroke="#3557D6" stroke-width="2.5" fill="none" style="--len:100"/>
+      <g font-family="Noto Sans JP" font-size="15" font-weight="700" fill="#142572">
+        <circle cx="330" cy="210" r="9" fill="#142572"><animate attributeName="r" values="9;13;9" dur="2s" repeatCount="indefinite"/></circle>
+        <rect x="282" y="222" width="96" height="30" rx="15" fill="#fff" stroke="#142572"/><text x="330" y="242" text-anchor="middle">台湾 本社</text>
+        <circle cx="420" cy="95" r="7" fill="#F2A516"/><rect x="390" y="56" width="64" height="28" rx="14" fill="#fff" stroke="#DCE3F5"/><text x="422" y="75" text-anchor="middle">韓国</text>
+        <circle cx="470" cy="145" r="7" fill="#F2A516"/><rect x="482" y="130" width="64" height="28" rx="14" fill="#fff" stroke="#3557D6"/><text x="514" y="149" text-anchor="middle" fill="#3557D6">日本</text>
+        <circle cx="380" cy="228" r="6" fill="#F2A516"/><rect x="392" y="236" width="64" height="28" rx="14" fill="#fff" stroke="#DCE3F5"/><text x="424" y="255" text-anchor="middle">香港</text>
+        <circle cx="230" cy="240" r="7" fill="#F2A516"/><rect x="150" y="196" width="64" height="28" rx="14" fill="#fff" stroke="#DCE3F5"/><text x="182" y="215" text-anchor="middle">タイ</text>
+        <circle cx="270" cy="305" r="7" fill="#F2A516"/><rect x="120" y="292" width="136" height="28" rx="14" fill="#fff" stroke="#DCE3F5"/><text x="188" y="311" text-anchor="middle">シンガポール</text>
+      </g>
+    </svg><div class="card box a d3" style="left:88px;top:520px;width:456px;height:250px"><div class="no">SERVICE</div><h3>Raccoon AI Service</h3><p>自社専用の AI カスタマーサービス。</p></div><div class="card box a d4" style="left:572px;top:520px;width:456px;height:250px"><div class="no">GEO</div><h3>Raccoon AI GEO</h3><p>AI 検索時代のブランド戦略。</p></div><div class="card box a d5" style="left:1056px;top:520px;width:456px;height:250px"><div class="no">CREW</div><h3>Raccoon AI Crew</h3><p>企業のための AI 社員。<br><b>本資料でご紹介しています。</b></p></div></section>
+<section class="slide cover"><div class="center"><img class="a z" src="assets/raccoon-logo.svg" style="width:380px"><div class="ttl a d2">物流・運送業の配車と連絡を、<br>いつものトークから。</div><div class="tag a d4">まずは1つの業務で、お試しください</div><div class="a d6 who">Raccoon AI合同会社　鄧 詩華（トウ シカ）　sika@raccoonai.co</div></div></section>
+</div><div id="notes"></div><div id="nav"><button id="prev">◀</button><span id="cnt"></span><button id="next">▶</button><button id="bf">全画面 (f)</button></div>
+<script>const D=[{"t": "表紙", "s": ""}, {"t": "業界の状況", "s": ""}, {"t": "これまでとこれから", "s": ""}, {"t": "Crew とは", "s": ""}, {"t": "Jayce の役割", "s": ""}, {"t": "使う場面", "s": ""}, {"t": "現場の報告", "s": ""}, {"t": "3営業所の遅れと変更が、1つの一覧になります", "s": ""}, {"t": "荷主への連絡文を、状況に合わせて作ります", "s": ""}, {"t": "到着の時刻に、確認をリマインドします", "s": ""}, {"t": "1日の実績を集計して、Excel ファイルで返します", "s": ""}, {"t": "荷物の破損のお電話も、返し方から報告文まで", "s": ""}, {"t": "社内のルールから、新人向けの確認テストを作ります", "s": ""}, {"t": "役割ごとの使い方", "s": ""}, {"t": "権限・承認・ログ", "s": ""}, {"t": "導入の手順", "s": ""}, {"t": "Jayce を追加", "s": ""}, {"t": "招待", "s": ""}, {"t": "始め方", "s": ""}, {"t": "Q&A", "s": ""}, {"t": "会社紹介", "s": ""}, {"t": "まとめ", "s": ""}];
+const slides=[...document.querySelectorAll('.slide')],N=slides.length;let cur=0,pw=null,t0=null;
+slides.forEach((s,i)=>{if(i>0&&!s.classList.contains('cover')&&!s.classList.contains('secbg')&&!s.querySelector('img[src*="raccoon-logo"]')){const b=document.createElement('img');b.src='assets/raccoon-logo.svg';b.className='brandbar';s.appendChild(b)}
+  if(i>0){const p=document.createElement('div');p.className='pg';p.textContent=(i+1)+' / '+N;s.appendChild(p)}});
+function fit(){const k=Math.min(innerWidth/1600,innerHeight/900);document.getElementById('stage').style.transform=`translate(-50%,-50%) scale(${k})`}
+addEventListener('resize',fit);fit();
+let timers=[];const later=(f,ms)=>timers.push(setTimeout(f,ms));
+function play(s){timers.forEach(clearTimeout);timers=[];
+  s.querySelectorAll('.seq>*').forEach(e=>{e.classList.remove('on');e.style.display=''});s.querySelectorAll('.btn').forEach(b=>b.classList.remove('click'));
+  s.querySelectorAll('[data-count]').forEach(e=>{const v=+e.dataset.count;e.textContent=e.hasAttribute('data-sep')?v.toLocaleString('ja-JP'):v});
+  s.querySelectorAll('.seq').forEach(q=>{const gap=+(q.dataset.gap||800),start=+(q.dataset.start||700);[...q.children].forEach((c,i)=>later(()=>{const p=c.previousElementSibling;
+    if(p&&p.querySelector(':scope > .typing'))p.style.display='none';c.classList.add('on');const b=c.querySelector('#approve1,#approve2');if(b)later(()=>b.classList.add('click'),gap*.8)},start+i*gap))})}
+function go(n){n=Math.max(0,Math.min(N-1,n));slides[cur].classList.remove('active');cur=n;play(slides[n]);void slides[n].offsetWidth;slides[n].classList.add('active');
+  document.getElementById('cnt').textContent=(n+1)+' / '+N;document.getElementById('prog').style.width=((n+1)/N*100)+'%';
+  document.getElementById('notes').textContent=D[n].s;history.replaceState(null,'','#'+(n+1));sync()}
+function esc(t){return t.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+function sync(){if(!pw||pw.closed)return;const d=pw.document;
+  d.getElementById('h').textContent=(cur+1)+' / '+N+'　'+D[cur].t;
+  d.getElementById('s').innerHTML=esc(D[cur].s);d.getElementById('nx').textContent=cur+1<N?'次：'+D[cur+1].t:'最後のページです'}
+function presenter(){pw=window.open('','presenter','width=900,height=800');if(!pw)return;
+  pw.document.write('<meta charset="utf-8"><title>発表者ビュー</title><body style="font-family:sans-serif;margin:28px;line-height:1.9"><div id="clk" style="font-size:44px;font-weight:900;color:#3557D6">00:00</div><h2 id="h"></h2><div id="s" style="white-space:pre-wrap;font-size:20px;margin-top:16px"></div><hr><div id="nx" style="color:#666"></div>');
+  pw.document.close();pw.document.onkeydown=key;t0=t0||Date.now();sync()}
+setInterval(()=>{if(!pw||pw.closed||!t0)return;const s=Math.floor((Date.now()-t0)/1000);pw.document.getElementById('clk').textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')},500);
+function toggleNotes(){const e=document.getElementById('notes');e.style.display=e.style.display==='block'?'none':'block'}
+function fs(){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}
+function key(e){if(['ArrowRight','PageDown',' ','Enter'].includes(e.key)){e.preventDefault();go(cur+1)}
+  if(['ArrowLeft','PageUp','Backspace'].includes(e.key)){e.preventDefault();go(cur-1)}
+  if(e.key==='Home')go(0);if(e.key==='End')go(N-1);if(e.key==='f')fs()}
+addEventListener('keydown',key);
+document.getElementById('prev').onclick=()=>go(cur-1);document.getElementById('next').onclick=()=>go(cur+1);
+document.getElementById('bf').onclick=fs;
+document.getElementById('stage').addEventListener('click',e=>go(e.clientX>innerWidth/3?cur+1:cur-1));
+go((parseInt(location.hash.slice(1))||1)-1);
+document.getElementById('lang').addEventListener('click',e=>{e.stopPropagation();const a=e.target.closest('a');if(a){e.preventDefault();location.href=a.getAttribute('href')+location.hash}});</script></body></html>

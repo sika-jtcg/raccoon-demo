@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>製造業的現場管理，與 AI 員工同行。｜Raccoon AI Crew × LINE WORKS</title><link rel="icon" type="image/svg+xml" href="assets/raccoon-icon.svg"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+.duo{position:absolute;top:270px;width:688px}.duo .shot{width:688px;height:330px;object-fit:contain;object-position:top;background:#F3F5F5}.duo p{margin-top:18px;font-size:20px;color:var(--sub);text-align:center}
+.pd .kicker,.pd h1.t,.pd .lead{position:static;width:auto}.pd h1.t{font-size:48px}.pd .side{position:static;width:190px;gap:5px}.pd .pf .lab{font-size:14px}.pd .tag{margin:0;padding:1px 8px;font-size:11px}.pd .srcnote{left:auto;right:56px;top:112px;bottom:auto}
+:root{--navy:#142572;--blue:#3557D6;--sky:#6B96EC;--line:#DCE3F5;--ink:#1B2240;--sub:#5A6385;--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#E9ECF5;overflow:hidden;font-family:"Noto Sans TC",sans-serif;color:var(--ink)}
+#stage{position:absolute;width:1600px;height:900px;left:50%;top:50%;transform-origin:center center}
+.slide{position:absolute;inset:0;background:#fff;overflow:hidden;opacity:0;visibility:hidden;transition:opacity .4s var(--ease),visibility .4s}
+.slide.active{opacity:1;visibility:visible}
+.slide::before{content:"";position:absolute;right:-220px;top:-260px;width:720px;height:720px;border-radius:50%;background:radial-gradient(circle at 30% 30%,rgba(107,150,236,.2),rgba(107,150,236,0) 70%);pointer-events:none}
+.slide::after{content:"";position:absolute;left:-180px;bottom:-260px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(109,74,255,.09),rgba(109,74,255,0) 70%);pointer-events:none}
+.kicker{position:absolute;left:88px;top:56px;font-size:18px;font-weight:700;color:var(--blue);letter-spacing:.08em}
+h1.t{position:absolute;left:88px;top:92px;width:1424px;font-size:44px;font-weight:900;line-height:1.3;color:var(--navy)}
+h1.t em{font-style:normal;color:var(--blue)}
+.lead{position:absolute;left:88px;top:170px;font-size:22px;color:var(--sub)}
+.brandbar{position:absolute;right:56px;top:40px;height:28px}
+.pg{position:absolute;right:56px;bottom:22px;font-size:14px;color:#98A0BC}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 10px 30px rgba(20,37,114,.08)}
+.box{position:absolute;padding:34px}
+.box .no{font-weight:900;color:var(--blue);font-size:20px;margin-bottom:12px;letter-spacing:.06em}
+.box h3{font-size:30px;color:var(--navy);font-weight:900;margin-bottom:20px}
+.box p{font-size:21px;line-height:1.9;color:var(--sub)}
+.box p b{color:var(--navy)}
+.box ul{list-style:none;font-size:23px;line-height:1.6}
+.box li{margin-bottom:18px;padding-left:28px;position:relative}
+.box li::before{content:"●";position:absolute;left:0;color:var(--sky);font-size:13px;top:5px}
+.box h3.ok{color:var(--blue)}.box h3.ng{color:#B26A00}
+.warm{background:#FFF8EA;border-color:#FFE3A6}
+.summary{position:absolute;left:88px;right:88px;bottom:62px;background:var(--navy);color:#fff;border-radius:14px;padding:17px 28px;font-size:22px;font-weight:700}
+.summary b{color:#FFD36B}
+.a{opacity:0;transform:translateY(22px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
+.a.l{transform:translateX(-36px)}.a.r{transform:translateX(36px)}.a.z{transform:scale(.88)}
+.slide.active .a{opacity:1;transform:none}
+.slide.active .d1{transition-delay:.1s}.slide.active .d2{transition-delay:.2s}.slide.active .d3{transition-delay:.32s}.slide.active .d4{transition-delay:.44s}.slide.active .d5{transition-delay:.56s}.slide.active .d6{transition-delay:.68s}.slide.active .d7{transition-delay:.8s}.slide.active .d8{transition-delay:.92s}.slide.active .d9{transition-delay:1.04s}
+.center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.cover{background:linear-gradient(135deg,#fff 0%,#F2F5FF 55%,#E6ECFF 100%)}
+.ttl{font-size:56px;font-weight:900;color:var(--navy);line-height:1.45;margin-top:44px}
+.tag{margin-top:40px;padding:15px 46px;border-radius:999px;background:var(--navy);color:#fff;font-size:24px;font-weight:700}
+.who{margin-top:40px;font-size:19px;color:var(--sub)}
+.ag{position:absolute;left:88px;width:1424px;height:92px;display:flex;align-items:center;gap:30px;border:1px solid var(--line);border-radius:16px;padding:0 30px;background:#fff}
+.agn{width:52px;height:52px;border-radius:50%;background:var(--blue);color:#fff;font-weight:900;font-size:22px;display:grid;place-items:center}
+.agt{width:380px;font-size:28px;font-weight:900;color:var(--navy)}
+.agd{flex:1;font-size:19px;color:var(--sub)}
+.agm{font-size:28px;font-weight:900;color:var(--blue)}
+.stat{position:absolute;left:88px;top:240px;display:flex;gap:120px}
+.stat .big{font-size:110px;font-weight:900;color:var(--blue);line-height:1}
+.stat small{font-size:34px}.stat p{font-size:19px;color:var(--sub);margin-top:12px;line-height:1.7}
+.store{position:absolute;left:88px;width:420px;height:100px;border-radius:18px;background:#F3F6FF;border:1px solid var(--line);display:grid;place-items:center;font-size:23px;font-weight:700}
+.store.hl{background:#FFF1DB;border-color:#FFD68A}
+.arr{position:absolute;top:418px;font-size:64px;color:#F2A516;font-weight:900}
+.jc{position:absolute;left:660px;top:300px;width:300px;height:340px;border-radius:26px;background:var(--navy);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center}
+.jc img{width:80px;background:#fff;border-radius:50%;padding:12px}.jc b{font-size:34px}.jc span{font-size:21px;line-height:1.7}
+.hq{position:absolute;left:1150px;top:340px;width:362px;height:260px;padding:34px}
+.hq h3{font-size:28px;color:var(--navy);margin-bottom:18px}.hq p{font-size:22px;line-height:1.9;color:var(--sub)}
+.secbg{background:var(--navy);color:#fff}.secbg .brandbar{display:none}
+.sec{position:absolute;left:140px;top:250px}
+.secno{font-size:26px;font-weight:700;color:var(--sky);letter-spacing:.2em}
+.sect{font-size:96px;font-weight:900;margin-top:18px}
+.secsub{font-size:28px;opacity:.85;margin-top:22px}
+.secmin{display:inline-block;margin-top:50px;border:2px solid var(--sky);border-radius:99px;padding:8px 34px;font-size:24px;font-weight:700}
+.step{position:absolute;width:452px;height:200px;padding:28px 30px}
+.step .no{font-weight:900;color:var(--blue);font-size:18px;letter-spacing:.08em}
+.step h3{font-size:28px;color:var(--navy);font-weight:900;margin:12px 0 10px}.step p{font-size:19px;color:var(--sub)}
+.shotwrap{position:absolute;left:88px;top:190px;width:1000px;height:640px;display:flex;align-items:center;justify-content:center}
+.shot{display:block;max-width:100%;max-height:640px;border-radius:12px;border:1px solid #D9DEEE;box-shadow:0 20px 50px rgba(20,37,114,.16);background:#fff}
+.shotwrap>.shot{width:100%;height:100%;object-fit:contain;border:none;box-shadow:none;background:transparent;filter:drop-shadow(0 16px 30px rgba(20,37,114,.18))}
+.stack{position:relative;margin-right:40px}
+.side{position:absolute;left:1124px;top:210px;width:388px;display:flex;flex-direction:column;gap:18px}
+.point{padding:22px 26px}.point h3{font-size:21px;color:var(--blue);font-weight:900;margin-bottom:8px}.point p{font-size:20px;line-height:1.7}
+.srcnote{position:absolute;left:88px;bottom:22px;font-size:14px;color:#98A0BC}
+.rep{position:absolute;left:88px;width:1424px;display:flex;align-items:center;gap:40px}
+.rep b{width:260px;font-size:28px;color:var(--navy)}.rep .shot{width:1050px}
+.gov{position:absolute;width:700px;height:200px;padding:32px}
+.gov h3{font-size:28px;color:var(--navy);font-weight:900;margin-bottom:14px}.gov p{font-size:21px;line-height:1.8;color:var(--sub)}
+.qa{position:absolute;left:88px;width:1424px;height:120px;display:flex;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff}
+.qa .q{width:500px;background:#EEF2FF;color:var(--navy);font-size:23px;font-weight:900;display:flex;align-items:center;padding:0 30px}
+.qa .an{flex:1;font-size:21px;line-height:1.7;display:flex;align-items:center;padding:0 30px}
+#nav{position:fixed;bottom:12px;left:50%;transform:translateX(-50%);display:flex;gap:10px;align-items:center;background:rgba(20,37,114,.88);color:#fff;border-radius:99px;padding:6px 14px;font-size:13px;z-index:10;opacity:.15}
+#nav:hover{opacity:1}
+#nav button{background:none;border:none;color:#fff;font-size:14px;cursor:pointer;padding:4px 8px}
+#prog{position:fixed;left:0;top:0;height:4px;background:linear-gradient(90deg,var(--sky),var(--blue));z-index:10;transition:width .4s}
+#notes{position:fixed;left:0;right:0;bottom:0;max-height:38%;overflow:auto;background:rgba(16,20,44,.95);color:#fff;font-size:18px;line-height:1.9;padding:20px 40px;white-space:pre-wrap;display:none;z-index:9}
+
+
+.lw{position:absolute;background:#fff;border:1px solid #DDE3EC;border-radius:16px;box-shadow:0 18px 44px rgba(20,37,114,.14);overflow:hidden;display:flex;flex-direction:column}
+.lwh{display:flex;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid #EAEDF2;font-weight:700;font-size:17px;color:#111}
+.lwh img{width:24px}
+.lwb{flex:1;padding:16px 20px;display:flex;flex-direction:column;gap:12px;font-size:19px;line-height:1.6;color:#111;overflow:hidden}
+.lw .m{display:flex;gap:10px;align-items:flex-start}.lw .m.me{justify-content:flex-end}
+.lw .m>img,.lw .m>i{width:34px;height:34px;border-radius:50%;flex:none}
+.lw .m>i{background:#C9D2E3;color:#fff;font-style:normal;display:flex;align-items:center;justify-content:center;font-size:15px}
+.lw small{font-size:12px;color:#777;display:block;margin-bottom:3px}
+.lw .bb{background:#F1F2F6;border-radius:4px 16px 16px 16px;padding:9px 14px}
+.lw .me .bb{background:#C2ECFF;border-radius:16px 4px 16px 16px;max-width:86%}
+.lw table{border-collapse:collapse;margin:6px 0;font-size:17px;background:#fff}
+.lw td,.lw th{border:1px solid #DDE3EC;padding:4px 12px;text-align:left}
+.lw th{background:#E8EDF8}
+.apps{position:absolute;right:56px;top:96px;display:flex;gap:12px}
+.apps span{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid #DCE3F5;border-radius:999px;padding:8px 16px;font-size:15px;font-weight:700;box-shadow:0 6px 16px rgba(20,37,114,.08)}
+.apps img{width:22px;height:22px;object-fit:contain}
+
+
+#nav{left:auto;right:130px;transform:none;opacity:.12}
+.cv .lg{position:absolute;left:88px;top:72px;width:250px}
+.cv .for{position:absolute;left:88px;top:222px;display:flex;align-items:center;gap:18px;font-size:17px;font-weight:700;color:var(--blue);letter-spacing:.28em}.cv .for i{width:56px;height:2px;background:var(--blue)}
+.cv h1{position:absolute;left:88px;top:262px;width:790px;font-size:54px;line-height:1.35;font-weight:700;color:var(--navy);letter-spacing:.01em;white-space:nowrap}.cv h1 span{display:block;font-size:96px;font-weight:900;line-height:1.3;letter-spacing:.02em;margin-left:-4px}
+.cv h1 em,.ttl em{font-style:normal;color:var(--blue)}
+.cv .sb{position:absolute;left:88px;top:500px;font-size:23px;color:var(--sub)}
+.cv .tg{position:absolute;left:88px;top:574px;padding:13px 34px;border-radius:99px;background:var(--navy);color:#fff;font-size:21px;font-weight:700}
+.cv .co{position:absolute;left:88px;bottom:62px;font-size:18px;color:var(--sub)}
+.st{position:absolute;left:88px;top:250px;width:560px;height:480px;border-radius:22px;background:var(--navy);color:#fff;padding:54px 44px}
+.st .n{font-size:104px;font-weight:900;line-height:1.1;white-space:nowrap}.st .n.s{font-size:78px}.st small{font-size:40px;margin-left:6px}
+.st p{font-size:24px;line-height:1.7;margin-top:34px;font-weight:700}
+.im{position:absolute;left:684px;width:828px;height:148px;padding:24px 32px}.im h3{font-size:26px;color:var(--navy);font-weight:900;margin-bottom:8px}.im p{font-size:20px;line-height:1.65;color:var(--sub)}
+.ba{position:absolute;top:210px;width:690px;height:560px;border-radius:20px;padding:32px 36px;border:1px solid var(--line);background:#F5F6FA}
+.ba.af{background:#EDF2FF;border-color:#C3D1F7}.ba h3{font-size:25px;font-weight:900;color:var(--sub);margin-bottom:24px}.ba.af h3{color:var(--blue)}
+.ba div{display:flex;align-items:center;gap:18px;background:#fff;border-radius:14px;padding:0 24px;height:92px;margin-bottom:16px;font-size:23px;font-weight:700;color:var(--ink)}
+.ba i{font-style:normal;flex:none;width:40px;height:40px;border-radius:50%;background:#C6CCDC;color:#fff;font-size:18px;display:grid;place-items:center}.ba.af i{background:var(--blue)}
+.tl{position:absolute;top:210px;width:338px;height:560px}.tl .tm{font-size:25px;font-weight:900;color:var(--blue);text-align:center}
+.tl .dt{width:22px;height:22px;border-radius:50%;background:var(--blue);margin:14px auto 22px;border:4px solid #fff;box-shadow:0 0 0 3px var(--blue)}
+.tl .bx{height:440px;padding:28px 26px}.tl h3{font-size:24px;font-weight:900;color:var(--navy);line-height:1.45;height:78px}
+.tl .ak{background:#C2ECFF;border-radius:16px 4px 16px 16px;padding:14px 16px;font-size:19px;line-height:1.6;height:124px;margin:14px 0 20px}
+.tl .rs{font-size:15px;color:var(--sub)}.tl .rs b{display:block;font-size:20px;color:var(--navy);margin-top:4px;line-height:1.5}
+.ln{position:absolute;left:200px;width:1200px;top:273px;height:4px;background:#C3D1F7}
+.rt{position:absolute;left:88px;top:205px;width:1424px;border-collapse:separate;border-spacing:0 12px}
+.rt th{font-size:18px;color:var(--sub);text-align:left;padding:0 26px 2px}
+.rt td{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);height:116px;padding:0 26px;font-size:21px}
+.rt td:first-child{border-left:1px solid var(--line);border-radius:16px 0 0 16px;font-weight:900;font-size:24px;color:var(--navy);width:250px}
+.rt td:last-child{border-right:1px solid var(--line);border-radius:0 16px 16px 0;font-weight:700;color:var(--blue);width:380px}
+.rt span{display:inline-block;background:#C2ECFF;border-radius:16px 4px 16px 16px;padding:10px 18px}
+.gp{top:210px;width:456px;height:500px}
+.pl{position:absolute;top:210px;width:456px;height:300px;padding:30px 32px}.pl .no{font-weight:900;color:var(--blue);font-size:19px;letter-spacing:.04em}.pl h3{font-size:28px;color:var(--navy);font-weight:900;margin:10px 0 16px}.pl p{font-size:20px;line-height:1.75;color:var(--sub)}
+.kp{position:absolute;left:88px;top:545px;width:1424px;height:190px;border-radius:18px;background:#EDF2FF;padding:26px 32px}.kp h3{font-size:21px;color:var(--blue);font-weight:900;margin-bottom:18px}.kp div{display:flex;gap:18px}.kp span{flex:1;background:#fff;border-radius:12px;height:78px;display:grid;place-items:center;font-size:20px;font-weight:700;color:var(--navy);text-align:center}
+.st{display:flex;flex-direction:column;justify-content:center}
+.lw.big .lwb{font-size:25px;gap:20px;padding:24px 26px}.lw.big table{font-size:22px}.lw.big td,.lw.big th{padding:8px 18px}.lw.big small{font-size:14px}.lw.big .m>img,.lw.big .m>i{width:42px;height:42px}.lw.big .me .bb{max-width:92%}
+.lw.mid .lwb{font-size:21.5px;gap:15px}.lw.mid table{font-size:19.5px}.lw.mid td,.lw.mid th{padding:6px 15px}
+.po{display:none!important}
+@page{size:1600px 900px;margin:0}
+@media print{html,body{height:auto;overflow:visible;background:#fff}#stage{position:static;transform:none!important;height:auto}
+.slide{position:relative;inset:auto;width:1600px;height:900px;opacity:1!important;visibility:visible!important;break-after:page;break-inside:avoid;transition:none}
+.slide .a{opacity:1!important;transform:none!important;transition:none!important}#nav,#prog,#notes,.so{display:none!important}.po{display:block!important}
+.card,.lw,.shot{box-shadow:none!important;filter:none!important}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+
+#lang{position:absolute;right:236px;top:35px;z-index:20;display:flex;border:1px solid #C3D1F7;border-radius:99px;background:#fff;overflow:hidden;font-size:15px;font-weight:700;line-height:1}
+#lang a,#lang b{padding:10px 16px;text-decoration:none;color:#5B678F}#lang b{background:#3557D6;color:#fff}#lang a:hover{background:#EDF2FF}
+@media print{#lang{display:none!important}}
+</style></head><body><div id="prog"></div><div id="stage"><div id="lang"><a data-l href="mfg.html">日本語</a><b>中文</b></div>
+<section class="slide cover cv"><img class="lg a" src="assets/raccoon-logo.svg"><div class="for a d1"><i></i>MANUFACTURING</div><h1 class="a d2"><span>製造業的</span>現場管理，<em>與 AI 員工同行。</em></h1><div class="sb a d3">各工廠的點檢結果與發現，朝會前就能共享</div><div class="tg a d4">在 LINE WORKS 上使用的 Raccoon AI Crew</div><div class="co a d5">Raccoon AI合同会社</div><div class="lw a r d4 mid" style="left:890px;top:225px;width:620px;height:430px"><div class="lwh"><img src="assets/logo_lineworks.png">Raccoon 製作所　生產管理部</div><div class="lwb"><div class="m me"><div class="bb">@Jayce 整理今天早上的點檢回報</div></div><div class="m"><img src="assets/raccoon-icon.svg"><div><small>Jayce</small><div class="bb"><table><tr><th>工廠</th><th>狀況</th><th>內容</th></tr><tr><td>第 1 工廠</td><td>完成</td><td>無異常</td></tr><tr><td>第 2 工廠</td><td><b style='color:#E5484D'>處理中</b></td><td>3 號機有異音</td></tr><tr><td>第 3 工廠</td><td>已清理</td><td>走道漏油</td></tr></table></div></div></div></div></div><div class="pg" style="bottom:62px">畫面為應用示意</div></section>
+<section class="slide "><div class="kicker a">製造業的現況</div><h1 class="t a d1">安全第一的製造業，<em>異常與發現</em>必須盡早共享</h1><div class="st a l d2"><div class="n s">26,371<small>人</small></div><p>日本製造業因職業災害<br>停工 4 天以上的死傷人數（2025年）</p></div><div class="card im a r d3" style="top:250px"><h3>點檢結果太晚到齊</h3><p>因為要回收紙本點檢表再抄寫，有時趕不上朝會。</p></div><div class="card im a r d4" style="top:416px"><h3>異常不易傳到其他工廠</h3><p>一間工廠發生的事，要通知到有相同設備的工廠，得花上一段時間。</p></div><div class="card im a r d5" style="top:582px"><h3>注意事項難以傳達給所有人</h3><p>有外籍員工的現場，需要準備多種語言的注意事項。</p></div><div class="srcnote">出處：日本厚生勞動省「令和 7 年職業災害發生狀況」。各業別中人數最多</div></section>
+<section class="slide "><div class="kicker a">BEFORE / AFTER</div><h1 class="t a d1">製造業的開工點檢，<em>朝會前</em>就能共享</h1><div class="ba a l d2" style="left:88px"><h3>過去的流程（例）</h3><div><i>1</i>逐廠回收紙本點檢表</div><div><i>2</i>把結果抄寫到一覽表</div><div><i>3</i>打電話確認有異常的設備</div><div><i>4</i>撰寫朝會用的注意事項</div></div><div class="ba af a r d4" style="left:822px"><h3>交給 Jayce 的做法</h3><div><i>1</i>各工廠在平常的群組回報</div><div><i>2</i>生產管理請 Jayce「整理一下」</div><div><i>3</i>接著請它寫注意事項與公告</div></div><div class="srcnote">此為業務流程示例</div></section>
+<section class="slide "><div class="kicker a">RACCOON AI CREW</div><h1 class="t a d1">把 AI 員工，請進<em>職場聊天室</em>的服務</h1><div class="card box a d3" style="left:88px;top:270px;width:456px;height:430px"><div class="no">01</div><h3>AI 員工</h3><p>有名字、有職責的 AI，以團隊一員的身分加入 LINE WORKS 聊天室。</p></div><div class="card box a d4" style="left:572px;top:270px;width:456px;height:430px"><div class="no">02</div><h3>開口交代就好</h3><p>不需要學新的畫面或操作。用交代同事的說法，<b>@提及</b>就能交辦。</p></div><div class="card box a d5" style="left:1056px;top:270px;width:456px;height:430px"><div class="no">03</div><h3>串接業務系統</h3><p>串接 Google 試算表、Zendesk、Notion 等，能查詢與彙整的範圍更大。</p></div><div class="summary a d7">不是多一套新工具，而是<b>平常的聊天室</b>裡多了一位幫手</div></section>
+<section class="slide "><div class="kicker a">AI 員工 JAYCE</div><h1 class="t a d1">讀取現場回報，在有人交辦時<em>彙整成一份</em></h1><div class="store a l d2" style="top:290px">第 1 工廠｜開工點檢 完成</div><div class="store a l d3" style="top:420px">第 2 工廠｜3 號機有異音</div><div class="store a l d4" style="top:550px">第 3 工廠｜已清理走道漏油</div><div class="arr a d4" style="left:540px">→</div><div class="jc a z d5"><img src="assets/raccoon-icon.svg"><b>Jayce</b><span>讀取各群組<br>彙整狀況</span></div><div class="arr a d6" style="left:1010px">→</div><div class="card hq a r d7"><h3>生產管理部</h3><p>交代一句「整理今天<br>早上的點檢回報」</p></div><div class="srcnote">以 Raccoon 製作所（零件製造商 3 間工廠・虛構）為例</div><div class="summary a d8">對外發送，以及該由人決定的事，都會<b>經負責人確認後</b>才執行</div></section>
+<section class="slide "><div class="kicker a">使用時機</div><h1 class="t a d1">從開工前到收工，跟著<em>現場的一天</em>使用</h1><div class="ln a d1"></div><div class="tl a d2" style="left:88px"><div class="tm">開工前</div><div class="dt"></div><div class="card bx"><h3>回報點檢結果</h3><div class="ak">3 號機有異音，已停機點檢中</div><div class="rs">結果<b>留在工廠群組</b></div></div></div><div class="tl a d3" style="left:450px"><div class="tm">朝會前</div><div class="dt"></div><div class="card bx"><h3>彙整點檢結果</h3><div class="ak">整理今天早上的點檢回報，也寫注意事項</div><div class="rs">結果<b>各廠一覽與注意事項</b></div></div></div><div class="tl a d4" style="left:812px"><div class="tm">10 點</div><div class="dt"></div><div class="card bx"><h3>確認點檢後的狀況</h3><div class="ak">10 點提醒大家回報 3 號機的點檢結果</div><div class="rs">結果<b>在指定時間自動發送</b></div></div></div><div class="tl a d5" style="left:1174px"><div class="tm">收工前</div><div class="dt"></div><div class="card bx"><h3>準備注意告示</h3><div class="ak">用英文和日文做漏油注意告示</div><div class="rs">結果<b>張貼用的告示文字</b></div></div></div><div class="srcnote">以 Raccoon 製作所（零件製造商 3 間工廠・虛構）為例</div></section>
+<section class="slide "><div class="kicker a">應用情境 1</div><h1 class="t a d1">各工廠只要在<em>平常的群組</em>裡回報</h1><div class="lw a d2 big" style="left:88px;top:210px;width:456px;height:440px"><div class="lwh"><img src="assets/logo_lineworks.png">第 1 工廠</div><div class="lwb"><div class="m"><i>班</i><div><small>班長</small><div class="bb">開工點檢全部完成，沒有異常。</div></div></div></div></div><div class="lw a d3 big" style="left:572px;top:210px;width:456px;height:440px"><div class="lwh"><img src="assets/logo_lineworks.png">第 2 工廠</div><div class="lwb"><div class="m"><i>班</i><div><small>班長</small><div class="bb">3 號機有異音，已停機點檢中，並已聯絡保養人員。</div></div></div></div></div><div class="lw a d4 big" style="left:1056px;top:210px;width:456px;height:440px"><div class="lwh"><img src="assets/logo_lineworks.png">第 3 工廠</div><div class="lwb"><div class="m"><i>班</i><div><small>班長</small><div class="bb">走道有漏油，已清理完畢，原因確認中。</div></div></div></div></div><div class="srcnote">此為應用示意。公司名稱、人名與數字皆為虛構</div><div class="summary a d6">涉及設備停機或人員安全的緊急聯絡，優先依照<b>既有的聯絡程序</b></div></section>
+<section class="slide "><div class="kicker a">應用情境 2</div><h1 class="t a d1">3 間工廠的<em>開工點檢</em>，朝會前彙整成一份一覽</h1><div class="lw a d3 mid" style="left:88px;top:190px;width:1036px;height:630px"><div class="lwh"><img src="assets/logo_lineworks.png">生產管理部</div><div class="lwb"><div class="m me"><div class="bb">@Jayce 整理第 1、第 2、第 3 工廠今天早上的點檢回報，也寫好朝會要說的注意事項。</div></div><div class="m"><img src="assets/raccoon-icon.svg"><div><small>Jayce</small><div class="bb">以下是今天早上的點檢結果。<table><tr><th>工廠</th><th>狀況</th><th>內容</th><th>待處理事項</th></tr><tr><td>第 1 工廠</td><td><b style='color:#1B8A5A'>完成</b></td><td>沒有異常回報</td><td>無</td></tr><tr><td>第 2 工廠</td><td><b style='color:#E5484D'>處理中</b></td><td>3 號機有異音，停機點檢中</td><td>原因與預計恢復時間</td></tr><tr><td>第 3 工廠</td><td><b>已清理</b></td><td>走道漏油</td><td>確認漏油原因</td></tr></table><b>朝會用注意事項</b><br>「第 3 工廠的走道發生漏油。請留意腳下，發現漏油時不要靠近，並立刻向負責人回報。」</div></div></div></div></div><div class="card box a d4" style="left:1152px;top:190px;width:360px;height:185px;padding:22px 26px"><h3>區分狀況</h3><p>整理完成、處理中<br>與已清理</p></div><div class="card box a d5" style="left:1152px;top:395px;width:360px;height:185px;padding:22px 26px"><h3>待處理事項</h3><p>列出確認原因等<br>還沒完成的工作</p></div><div class="card box a d6" style="left:1152px;top:600px;width:360px;height:185px;padding:22px 26px"><h3>注意事項也備妥</h3><p>同時產出<br>朝會可直接念的文字</p></div><div class="srcnote">此為應用示意。公司名稱、人名與數字皆為虛構</div></section>
+<section class="slide "><div class="kicker a">應用情境 3</div><h1 class="t a d1">停機設備的<em>確認事項</em>，整理清楚</h1><div class="lw a d3 " style="left:88px;top:190px;width:1036px;height:630px"><div class="lwh"><img src="assets/logo_lineworks.png">生產管理部</div><div class="lwb"><div class="m me"><div class="bb">@Jayce 關於第 2 工廠的 3 號機，幫我整理要向保養人員確認的事。</div></div><div class="m"><img src="assets/raccoon-icon.svg"><div><small>Jayce</small><div class="bb">以下是 3 號機目前的回報內容與確認事項。<table><tr><th>項目</th><th>目前已知</th><th>確認內容</th></tr><tr><td>症狀</td><td>有異音</td><td>異音位置、開始時間</td></tr><tr><td>處理</td><td>停機點檢中</td><td>原因、是否需更換零件</td></tr><tr><td>恢復</td><td>沒有回報</td><td>預計恢復時間</td></tr><tr><td>生產</td><td>沒有回報</td><td>對今日計畫的影響</td></tr></table></div></div></div><div class="m me"><div class="bb">寫成要傳給保養人員的訊息。</div></div><div class="m"><img src="assets/raccoon-icon.svg"><div><small>Jayce</small><div class="bb">辛苦了。關於第 2 工廠的 3 號機，請在確認後，將異音原因、是否需更換零件，以及預計恢復時間回報到這個群組。</div></div></div></div></div><div class="card box a d4" style="left:1152px;top:190px;width:360px;height:185px;padding:22px 26px"><h3>已知與未知</h3><p>把已回報的內容<br>與不清楚的地方分開整理</p></div><div class="card box a d5" style="left:1152px;top:395px;width:360px;height:185px;padding:22px 26px"><h3>連訊息都寫好</h3><p>從一覽產出<br>給保養人員的訊息</p></div><div class="card box a d6" style="left:1152px;top:600px;width:360px;height:185px;padding:22px 26px"><h3>由現場判斷</h3><p>設備是否恢復運轉<br>由負責人決定</p></div><div class="srcnote">此為應用示意。公司名稱、人名與數字皆為虛構</div></section>
+<section class="slide "><div class="kicker a">應用情境 4</div><h1 class="t a d1">在指定時間，提醒<em>回報點檢結果</em></h1><div class="lw a d3 big" style="left:88px;top:190px;width:1036px;height:630px"><div class="lwh"><img src="assets/logo_lineworks.png">第 2 工廠</div><div class="lwb"><div class="m me"><div class="bb">@Jayce 今天 10 點，在這個群組提醒大家回報 3 號機的點檢結果。</div></div><div class="m"><img src="assets/raccoon-icon.svg"><div><small>Jayce</small><div class="bb">收到。今天 10:00 會在這個群組發送點檢結果的提醒。</div></div></div><div class="m"><img src="assets/raccoon-icon.svg"><div><small>Jayce</small><div class="bb">請回報 3 號機的點檢結果。<br>請將異音原因與預計恢復時間，回報到這個群組。</div></div></div></div></div><div class="card box a d4" style="left:1152px;top:190px;width:360px;height:185px;padding:22px 26px"><h3>交辦方式</h3><p>用文字說明<br>時間與內容即可</p></div><div class="card box a d5" style="left:1152px;top:395px;width:360px;height:185px;padding:22px 26px"><h3>送達位置</h3><p>直接發送到<br>提出交辦的群組</p></div><div class="card box a d6" style="left:1152px;top:600px;width:360px;height:185px;padding:22px 26px"><h3>情境</h3><p>適用於點檢、清掃、<br>日報截止等</p></div><div class="srcnote">此為應用示意。公司名稱、人名與數字皆為虛構</div></section>
+<section class="slide "><div class="kicker a">應用情境 5</div><h1 class="t a d1"><em>英文注意告示</em>，用平常的語言交代就能完成</h1><div class="lw a d3 " style="left:88px;top:190px;width:1036px;height:630px"><div class="lwh"><img src="assets/logo_lineworks.png">第 3 工廠</div><div class="lwb"><div class="m me"><div class="bb">@Jayce 用英文和日文做簡短的走道漏油注意告示。內容是發現時不要靠近，並向負責人回報。</div></div><div class="m"><img src="assets/raccoon-icon.svg"><div><small>Jayce</small><div class="bb"><div style='display:flex;gap:28px'><div style='flex:1;border:2px solid #3557D6;border-radius:12px;padding:16px 20px;background:#fff'><b style='font-size:26px;color:#3557D6'>CAUTION</b><br><b>Oil on the floor</b><br><br>Watch your step.<br>Keep away from the oil.<br>Report it to your supervisor right away.</div><div style='flex:1;border:2px solid #3557D6;border-radius:12px;padding:16px 20px;background:#fff'><b style='font-size:26px;color:#3557D6'>注意（日文版）</b><br><b>地面漏油</b><br><br>請留意腳下。<br>請勿靠近油漬。<br>請立刻向負責人回報。</div></div><br>張貼前，請確認內容符合公司的安全標準。</div></div></div></div></div><div class="card box a d4" style="left:1152px;top:190px;width:360px;height:185px;padding:22px 26px"><h3>同時產出 2 種語言</h3><p>英文與日文<br>內容一致</p></div><div class="card box a d5" style="left:1152px;top:395px;width:360px;height:185px;padding:22px 26px"><h3>文字簡短</h3><p>控制在現場<br>容易閱讀的長度</p></div><div class="card box a d6" style="left:1152px;top:600px;width:360px;height:185px;padding:22px 26px"><h3>張貼之前</h3><p>由安全負責人與<br>懂該語言的人確認</p></div><div class="srcnote">此為應用示意。公司名稱、人名與數字皆為虛構</div></section>
+<section class="slide "><div class="kicker a">應用情境 6</div><h1 class="t a d1"><em>虛驚事件</em>，整理成地點與對策一覽</h1><div class="lw a d3 mid" style="left:88px;top:190px;width:1036px;height:630px"><div class="lwh"><img src="assets/logo_lineworks.png">安全衛生委員會</div><div class="lwb"><div class="m me"><div class="bb">@Jayce 把本週的虛驚事件，依地點、內容、對策提案列成一覽。（貼上各工廠的回報）</div></div><div class="m"><img src="assets/raccoon-icon.svg"><div><small>Jayce</small><div class="bb">本週的虛驚事件共 3 件。<table><tr><th>地點</th><th>內容</th><th>對策提案</th><th>負責人</th></tr><tr><td>第 1 工廠 走道</td><td>推車差點撞到人</td><td>重新劃設走道標線</td><td>鈴木</td></tr><tr><td>第 2 工廠 2 號機</td><td>手套差點被捲入</td><td>檢視作業手冊</td><td>高橋</td></tr><tr><td>第 3 工廠 走道</td><td>因漏油腳滑了一下</td><td>點檢改為每天 2 次</td><td><b style='color:#E5484D'>未定</b></td></tr></table>第 3 工廠的對策還沒有負責人。與走道有關的回報有 2 件，建議 3 間工廠都確認走道狀況。</div></div></div></div></div><div class="card box a d4" style="left:1152px;top:190px;width:360px;height:185px;padding:22px 26px"><h3>整理成相同格式</h3><p>統一各工廠<br>不同的寫法</p></div><div class="card box a d5" style="left:1152px;top:395px;width:360px;height:185px;padding:22px 26px"><h3>發現趨勢</h3><p>指出與走道有關的<br>回報有 2 件</p></div><div class="card box a d6" style="left:1152px;top:600px;width:360px;height:185px;padding:22px 26px"><h3>對策由委員會決定</h3><p>依提案決定<br>負責人與期限</p></div><div class="srcnote">此為應用示意。公司名稱、人名與數字皆為虛構</div></section>
+<section class="slide "><div class="kicker a">應用情境 7</div><h1 class="t a d1">依安全規則，製作<em>確認測驗</em></h1><div class="lw a d3 mid" style="left:88px;top:190px;width:1036px;height:630px"><div class="lwh"><img src="assets/logo_lineworks.png">教育訓練負責人</div><div class="lwb"><div class="m me"><div class="bb">@Jayce 這是漏油的規則：發現時不要靠近，通知周圍的人，並立刻向負責人回報。清理要等接到指示後再進行。請依這些規則出 2 題確認測驗，並附答案與理由。</div></div><div class="m"><img src="assets/raccoon-icon.svg"><div><small>Jayce</small><div class="bb"><b>第 1 題</b>　在走道發現漏油，最先要做什麼？<br><b>第 2 題</b>　附近有拖把，可以馬上自己擦掉嗎？<br><br><b>答案</b><br>1：不要靠近，通知周圍的人，並立刻向負責人回報（有人經過可能會滑倒）<br>2：接到指示後再清理（處理方式會因油的種類與漏油原因而不同）</div></div></div></div></div><div class="card box a d4" style="left:1152px;top:190px;width:360px;height:185px;padding:22px 26px"><h3>依自家公司規則</h3><p>根據貼上的規則<br>出題</p></div><div class="card box a d5" style="left:1152px;top:395px;width:360px;height:185px;padding:22px 26px"><h3>附上理由</h3><p>一併說明<br>為什麼危險</p></div><div class="card box a d6" style="left:1152px;top:600px;width:360px;height:185px;padding:22px 26px"><h3>使用方式</h3><p>用於朝會、到職培訓、<br>安全週</p></div><div class="srcnote">此為應用示意。公司名稱、人名與數字皆為虛構</div></section>
+<section class="slide "><div class="kicker a">各職務的用法</div><h1 class="t a d1">製造業的每位負責人，都能用<em>自己的說法</em>交辦</h1><table class="rt a d2"><tr><th>職務</th><th>日常業務</th><th>交辦範例</th><th>得到的結果</th></tr><tr><td>生產管理</td><td>掌握所有工廠的點檢結果</td><td><span>整理今天早上的點檢回報</span></td><td>各廠一覽、待處理事項</td></tr><tr><td>班長</td><td>朝會提醒注意事項</td><td><span>幫我寫朝會要說的注意事項</span></td><td>可直接念的注意事項</td></tr><tr><td>安全衛生負責人</td><td>整理虛驚事件</td><td><span>依地點和對策列成一覽</span></td><td>一覽、對策提案</td></tr><tr><td>教育訓練負責人</td><td>多語公告與教育訓練</td><td><span>用英文和日文做注意告示</span></td><td>2 種語言的告示、確認測驗</td></tr></table></section>
+<section class="slide "><div class="kicker a">安心使用的機制</div><h1 class="t a d1">在公司內推廣所需的<em>權限・核准・紀錄</em></h1><div class="card gov a d3" style="left:88px;top:260px"><h3>依組織圖設定權限</h3><p>依部門與角色設定「誰能問什麼」，也能設定個人例外。</p></div><div class="card gov a d4" style="left:812px;top:260px"><h3>全公司政策優先</h3><p>「財務資料僅限會計」「對外發送需核准」等規則，可一次套用到全公司。</p></div><div class="card gov a d5" style="left:88px;top:490px"><h3>操作分為 3 種等級</h3><p>AI 員工的每項操作，可選「自動執行」「主管核准」或「停用」。</p></div><div class="card gov a d6" style="left:812px;top:490px"><h3>留下紀錄</h3><p>誰問了什麼、回答或拒絕了什麼，都會留在稽核紀錄。</p></div><div class="summary a d8">使用狀況與費用畫面，僅<b>擁有者權限</b>的人能開啟</div></section>
+<section class="slide "><div class="kicker a">導入步驟</div><h1 class="t a d1">導入只要 <em>6 個步驟</em>，管理員只需操作前 4 步</h1><div class="card step a d2" style="left:88px;top:270px"><div class="no">STEP 1</div><h3>開啟應用程式</h3><p>管理員畫面的「App」</p></div><div class="card step a d3" style="left:574px;top:270px"><div class="no">STEP 2</div><h3>新增 Jayce</h3><p>在詳細頁點選「新增」</p></div><div class="card step a d4" style="left:1060px;top:270px"><div class="no">STEP 3</div><h3>同意權限與條款</h3><p>4 項存取權限</p></div><div class="card step a d5" style="left:88px;top:500px"><div class="no">STEP 4</div><h3>選擇使用成員</h3><p>儲存後即完成新增</p></div><div class="card step a d6" style="left:574px;top:500px"><div class="no">STEP 5</div><h3>邀請進聊天室</h3><p>在「邀請 Bot」選擇 Jayce</p></div><div class="card step a d7" style="left:1060px;top:500px"><div class="no">STEP 6</div><h3>用 @ 開始對話</h3><p>用平常的說法交辦即可</p></div><div class="summary a d9">必要條件：LINE WORKS 的<b>管理員權限</b>（STEP 1〜4）</div></section>
+<section class="slide "><div class="kicker a">STEP 2 / 6</div><h1 class="t a d1">在詳細頁點選「追加する（新增）」</h1><div class="shotwrap a l d2"><img class="shot" src="assets/s2.png" alt="" style=""></div><div class="side"><div class="card point a r d3"><h3>提供者</h3><p>Raccoon AI合同会社</p></div><div class="card point a r d4"><h3>適用方案</h3><p>Free、Standard、<br>Advanced</p></div><div class="card point a r d5"><h3>新增 App</h3><p>免費。Crew 使用費<br>另行說明</p></div></div><div class="srcnote">此為 2026年12月14日 的 LINE WORKS 日文實機畫面</div></section>
+<section class="slide "><div class="kicker a">STEP 5 / 6</div><h1 class="t a d1">把 Jayce 邀請進聊天室</h1><div class="shotwrap a l d2"><div style="display:flex;gap:28px;align-items:center"><img class="shot" src="assets/s5a.png" alt="" style="width:300px"><img class="shot" src="assets/s5b.png" alt="" style="width:650px"></div></div><div class="side"><div class="card point a r d3"><h3>操作</h3><p>右上角「︙」→<br><b>Bot招待（邀請 Bot）</b></p></div><div class="card point a r d4"><h3>選擇</h3><p>勾選 <b>Jayce（ジェイス）</b><br>後按 OK</p></div></div><div class="srcnote">此為 2026年12月14日 的 LINE WORKS 日文實機畫面（部分經編輯）</div></section>
+<section class="slide "><div class="kicker a">起步範例</div><h1 class="t a d1">先從<em>小範圍</em>開始，確認效果</h1><div class="card pl a d2" style="left:88px"><div class="no">準備</div><h3>決定對象</h3><p>對象：生產管理部與 1〜2 間工廠<br>新增 Jayce，並邀請進收集回報的群組。</p></div><div class="card pl a d3" style="left:572px"><div class="no">試用（2 週）</div><h3>用在平常的業務</h3><p>回報的寫法不變，把彙整與撰寫聯絡訊息交給 Jayce。</p></div><div class="card pl a d4" style="left:1056px"><div class="no">擴大</div><h3>看結果再決定</h3><p>與導入前比較所花時間，再決定要用在哪些據點與業務。</p></div><div class="kp a d6"><h3>導入前後比較的項目</h3><div><span>所有工廠點檢結果到齊的時間</span><span>從回報異常到共享的時間</span><span>抄寫點檢表所花的時間</span></div></div></section>
+<section class="slide "><div class="kicker a">CASE STUDY｜台灣</div><h1 class="t a d1">PC 零組件品牌 LIAN LI，用 <em>4 位 AI 員工</em>服務全球</h1><div class="lead a d2">1983 年創立。透過 Amazon、Alibaba、官網與代理商銷售全球。公司內部用企業微信（WeCom），經營者從 LINE 交辦。</div><div class="card box a d3" style="left:88px;top:250px;width:338px;height:250px"><div class="no">GEO</div><h3>AI 搜尋優化</h3><p>追蹤 AI 搜尋的推薦狀況，並提出改善建議</p></div><div class="card box a d4" style="left:450px;top:250px;width:338px;height:250px"><div class="no">SERVICE</div><h3>顧客服務</h3><p>從購買前諮詢<br>到 RMA 受理，支援多語言</p></div><div class="card box a d5" style="left:812px;top:250px;width:338px;height:250px"><div class="no">OPS</div><h3>庫存・品質</h3><p>發現 RMA 或工廠處理的<br>異常並通知</p></div><div class="card box a d6" style="left:1174px;top:250px;width:338px;height:250px"><div class="no">經營幕僚</div><h3>經營報告</h3><p>每日、每週<br>向 CEO 回報狀況</p></div><div class="card box a d5" style="left:88px;top:540px;width:456px;height:230px;text-align:center"><div style="font-size:72px;font-weight:900;color:var(--blue);line-height:1.2">2 倍以上</div><p>AI 搜尋的推薦回答（導入半年）</p></div><div class="card box a d6" style="left:572px;top:540px;width:456px;height:230px;text-align:center"><div style="font-size:72px;font-weight:900;color:var(--blue);line-height:1.2">90% 以上</div><p>外部詢問由 AI 回應</p></div><div class="card box a d7" style="left:1056px;top:540px;width:456px;height:230px;text-align:center"><div style="font-size:72px;font-weight:900;color:var(--blue);line-height:1.2">80% 以上</div><p>顧客滿意度</p></div></section>
+<section class="slide "><div class="kicker a">Q&A</div><h1 class="t a d1">常見問題</h1><div class="qa a d2" style="top:215px;height:127px"><div class="q">需要串接設備或生產管理系統嗎？</div><div class="an">不串接也能開始。Jayce 會彙整各工廠寫在群組裡的回報。等到有需要時，再確認可以串接的系統。</div></div><div class="qa a d3" style="top:360px;height:127px"><div class="q">會每天自動彙整嗎？</div><div class="an">各群組的回報，是在負責人交辦時彙整。設定好時間的提醒，則會自動發送到提出交辦的群組。</div></div><div class="qa a d4" style="top:505px;height:127px"><div class="q">有公司外部人員的聊天室也能用嗎？</div><div class="an">適用於公司內部成員的聊天室。對外聯絡由 Jayce 擬好草稿，經負責人確認後再發送。</div></div><div class="qa a d5" style="top:650px;height:127px"><div class="q">擔心資訊外露或誤傳</div><div class="an">可依組織圖設定權限，對外發送也能設為需經核准。所有操作都會留下紀錄。</div></div></section>
+<section class="slide "><div class="kicker a">COMPANY</div><h1 class="t a d1">對話式 AI 解決方案 <em>Raccoon AI</em></h1><div class="lead a d2">讓每一次對話，都成為商機。</div><div class="stat" style="gap:56px;top:262px"><div class="a d3"><div class="big" style="font-size:92px">6<small>個市場</small></div><p>台灣・日本・新加坡<br>泰國・韓國・香港</p></div><div class="a d4"><div class="big" style="font-size:92px">1,500<small>+家</small></div><p>導入品牌數</p></div><div class="a d5"><div class="big" style="font-size:92px">80<small>%</small></div><p>AI 解決率</p></div></div><svg class="a d4" viewBox="0 0 640 340" style="position:absolute;left:932px;top:150px;width:580px;height:330px">
+      <rect x="0" y="0" width="640" height="340" rx="22" fill="#F3F6FF" stroke="#DCE3F5"/>
+      <g fill="#D6DEF5"><circle cx="120" cy="80" r="3"/></g>
+      <path d="M330 210 Q 380 120 420 95" class="draw" stroke="#3557D6" stroke-width="2.5" fill="none" style="--len:200"/>
+      <path d="M330 210 Q 430 150 470 145" class="draw" stroke="#3557D6" stroke-width="2.5" fill="none" style="--len:200"/>
+      <path d="M330 210 Q 260 210 230 240" class="draw" stroke="#3557D6" stroke-width="2.5" fill="none" style="--len:200"/>
+      <path d="M330 210 Q 300 270 270 305" class="draw" stroke="#3557D6" stroke-width="2.5" fill="none" style="--len:200"/>
+      <path d="M330 210 Q 360 230 380 228" class="draw" stroke="#3557D6" stroke-width="2.5" fill="none" style="--len:100"/>
+      <g font-family="Noto Sans TC" font-size="15" font-weight="700" fill="#142572">
+        <circle cx="330" cy="210" r="9" fill="#142572"><animate attributeName="r" values="9;13;9" dur="2s" repeatCount="indefinite"/></circle>
+        <rect x="282" y="222" width="96" height="30" rx="15" fill="#fff" stroke="#142572"/><text x="330" y="242" text-anchor="middle">台灣 總部</text>
+        <circle cx="420" cy="95" r="7" fill="#F2A516"/><rect x="390" y="56" width="64" height="28" rx="14" fill="#fff" stroke="#DCE3F5"/><text x="422" y="75" text-anchor="middle">韓國</text>
+        <circle cx="470" cy="145" r="7" fill="#F2A516"/><rect x="482" y="130" width="64" height="28" rx="14" fill="#fff" stroke="#3557D6"/><text x="514" y="149" text-anchor="middle" fill="#3557D6">日本</text>
+        <circle cx="380" cy="228" r="6" fill="#F2A516"/><rect x="392" y="236" width="64" height="28" rx="14" fill="#fff" stroke="#DCE3F5"/><text x="424" y="255" text-anchor="middle">香港</text>
+        <circle cx="230" cy="240" r="7" fill="#F2A516"/><rect x="150" y="196" width="64" height="28" rx="14" fill="#fff" stroke="#DCE3F5"/><text x="182" y="215" text-anchor="middle">泰國</text>
+        <circle cx="270" cy="305" r="7" fill="#F2A516"/><rect x="120" y="292" width="136" height="28" rx="14" fill="#fff" stroke="#DCE3F5"/><text x="188" y="311" text-anchor="middle">新加坡</text>
+      </g>
+    </svg><div class="card box a d3" style="left:88px;top:520px;width:456px;height:250px"><div class="no">SERVICE</div><h3>Raccoon AI Service</h3><p>企業專屬的 AI 客服。</p></div><div class="card box a d4" style="left:572px;top:520px;width:456px;height:250px"><div class="no">GEO</div><h3>Raccoon AI GEO</h3><p>AI 搜尋時代的品牌策略。</p></div><div class="card box a d5" style="left:1056px;top:520px;width:456px;height:250px"><div class="no">CREW</div><h3>Raccoon AI Crew</h3><p>企業的 AI 員工。<br><b>本資料介紹的服務。</b></p></div></section>
+<section class="slide cover"><div class="center"><img class="a z" src="assets/raccoon-logo.svg" style="width:380px"><div class="ttl a d2">製造業的現場管理，<br>從平常的聊天室開始。</div><div class="tag a d4">先從一項業務開始試用</div><div class="a d6 who">Raccoon AI合同会社　鄧 詩華　sika@raccoonai.co</div></div></section>
+</div><div id="notes"></div><div id="nav"><button id="prev">◀</button><span id="cnt"></span><button id="next">▶</button><button id="bf">全螢幕 (f)</button></div>
+<script>const D=[{"t": "", "s": ""}, {"t": "", "s": ""}, {"t": "", "s": ""}, {"t": "", "s": ""}, {"t": "", "s": ""}, {"t": "", "s": ""}, {"t": "", "s": ""}, {"t": "", "s": ""}, {"t": "", "s": ""}, {"t": "", "s": ""}, {"t": "", "s": ""}, {"t": "", "s": ""}, {"t": "", "s": ""}, {"t": "", "s": ""}, {"t": "", "s": ""}, {"t": "", "s": ""}, {"t": "", "s": ""}, {"t": "", "s": ""}, {"t": "", "s": ""}, {"t": "", "s": ""}, {"t": "", "s": ""}, {"t": "", "s": ""}, {"t": "", "s": ""}];
+const slides=[...document.querySelectorAll('.slide')],N=slides.length;let cur=0,pw=null,t0=null;
+slides.forEach((s,i)=>{if(i>0&&!s.classList.contains('cover')&&!s.classList.contains('secbg')&&!s.querySelector('img[src*="raccoon-logo"]')){const b=document.createElement('img');b.src='assets/raccoon-logo.svg';b.className='brandbar';s.appendChild(b)}
+  if(i>0){const p=document.createElement('div');p.className='pg';p.textContent=(i+1)+' / '+N;s.appendChild(p)}});
+function fit(){const k=Math.min(innerWidth/1600,innerHeight/900);document.getElementById('stage').style.transform=`translate(-50%,-50%) scale(${k})`}
+addEventListener('resize',fit);fit();
+let timers=[];const later=(f,ms)=>timers.push(setTimeout(f,ms));
+function play(s){timers.forEach(clearTimeout);timers=[];
+  s.querySelectorAll('.seq>*').forEach(e=>{e.classList.remove('on');e.style.display=''});s.querySelectorAll('.btn').forEach(b=>b.classList.remove('click'));
+  s.querySelectorAll('[data-count]').forEach(e=>{const v=+e.dataset.count;e.textContent=e.hasAttribute('data-sep')?v.toLocaleString('zh-TW'):v});
+  s.querySelectorAll('.seq').forEach(q=>{const gap=+(q.dataset.gap||800),start=+(q.dataset.start||700);[...q.children].forEach((c,i)=>later(()=>{const p=c.previousElementSibling;
+    if(p&&p.querySelector(':scope > .typing'))p.style.display='none';c.classList.add('on');const b=c.querySelector('#approve1,#approve2');if(b)later(()=>b.classList.add('click'),gap*.8)},start+i*gap))})}
+function go(n){n=Math.max(0,Math.min(N-1,n));slides[cur].classList.remove('active');cur=n;play(slides[n]);void slides[n].offsetWidth;slides[n].classList.add('active');
+  document.getElementById('cnt').textContent=(n+1)+' / '+N;document.getElementById('prog').style.width=((n+1)/N*100)+'%';
+  document.getElementById('notes').textContent=D[n].s;history.replaceState(null,'','#'+(n+1));sync()}
+function esc(t){return t.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+function sync(){if(!pw||pw.closed)return;const d=pw.document;
+  d.getElementById('h').textContent=(cur+1)+' / '+N+'　'+D[cur].t;
+  d.getElementById('s').innerHTML=esc(D[cur].s);d.getElementById('nx').textContent=cur+1<N?'次：'+D[cur+1].t:'最後のページです'}
+function presenter(){pw=window.open('','presenter','width=900,height=800');if(!pw)return;
+  pw.document.write('<meta charset="utf-8"><title>発表者ビュー</title><body style="font-family:sans-serif;margin:28px;line-height:1.9"><div id="clk" style="font-size:44px;font-weight:900;color:#3557D6">00:00</div><h2 id="h"></h2><div id="s" style="white-space:pre-wrap;font-size:20px;margin-top:16px"></div><hr><div id="nx" style="color:#666"></div>');
+  pw.document.close();pw.document.onkeydown=key;t0=t0||Date.now();sync()}
+setInterval(()=>{if(!pw||pw.closed||!t0)return;const s=Math.floor((Date.now()-t0)/1000);pw.document.getElementById('clk').textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')},500);
+function toggleNotes(){const e=document.getElementById('notes');e.style.display=e.style.display==='block'?'none':'block'}
+function fs(){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}
+function key(e){if(['ArrowRight','PageDown',' ','Enter'].includes(e.key)){e.preventDefault();go(cur+1)}
+  if(['ArrowLeft','PageUp','Backspace'].includes(e.key)){e.preventDefault();go(cur-1)}
+  if(e.key==='Home')go(0);if(e.key==='End')go(N-1);if(e.key==='f')fs()}
+addEventListener('keydown',key);
+document.getElementById('prev').onclick=()=>go(cur-1);document.getElementById('next').onclick=()=>go(cur+1);
+document.getElementById('bf').onclick=fs;
+document.getElementById('stage').addEventListener('click',e=>go(e.clientX>innerWidth/3?cur+1:cur-1));
+go((parseInt(location.hash.slice(1))||1)-1);
+document.getElementById('lang').addEventListener('click',e=>{e.stopPropagation();const a=e.target.closest('a');if(a){e.preventDefault();location.href=a.getAttribute('href')+location.hash}});</script></body></html>
