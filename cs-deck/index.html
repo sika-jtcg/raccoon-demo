@@ -189,10 +189,12 @@ table.price .strike{color:#9AA3C0;text-decoration:line-through}
 .stg .bd b{display:block;color:var(--navy);font-size:20px;margin-bottom:6px}
 
 /* nav */
-#nav{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);display:flex;gap:10px;align-items:center;background:rgba(20,37,114,.88);color:#fff;border-radius:99px;padding:6px 10px;font-size:13px;z-index:10;opacity:.25;transition:opacity .3s}
+#nav{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);display:flex;gap:10px;align-items:center;background:rgba(20,37,114,.88);color:#fff;border-radius:99px;padding:6px 10px;font-size:13px;z-index:10;opacity:.6;transition:opacity .3s;white-space:nowrap}
 #nav:hover{opacity:1}
 #nav button{background:none;border:none;color:#fff;font-size:18px;cursor:pointer;width:30px;height:30px;border-radius:50%}
 #nav button:hover{background:rgba(255,255,255,.15)}
+#nav a{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 14px;border-radius:99px;background:#fff;color:var(--navy);font-weight:700;text-decoration:none}
+#nav a:hover{background:var(--pale)}
 #prog{position:fixed;left:0;top:0;height:4px;background:linear-gradient(90deg,var(--sky),var(--blue));z-index:10;transition:width .4s var(--ease)}
 .grid-overview #stage{display:none}
 
@@ -827,7 +829,7 @@ table.price .strike{color:#9AA3C0;text-decoration:line-through}
 
 </div>
 
-<div id="nav"><button id="prev" title="前へ">‹</button><span id="cnt">1 / 1</span><button id="next" title="次へ">›</button><button id="fs" title="全画面">⛶</button></div>
+<div id="nav"><button id="prev" title="前へ">‹</button><span id="cnt">1 / 1</span><button id="next" title="次へ">›</button><button id="fs" title="全画面">⛶</button><a id="dl" href="raccoon-ai-service.pdf" download="RaccoonAI_Service_ご紹介資料.pdf" title="PDF をダウンロード"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M6.5 10 12 15.5 17.5 10M4 21h16"/></svg>PDF ダウンロード</a></div>
 
 <script>
 const slides=[...document.querySelectorAll('.slide')];
